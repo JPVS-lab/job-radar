@@ -101,6 +101,13 @@ Para leer tus alertas desde tu computadora, define antes las variables:
 
 Requiere solo Python 3.9+; no hay que instalar nada.
 
+## Cómo se usa (resumen)
+
+1. **GitHub (automático):** cada día a las 7:17 a. m. te llega un correo con prácticas en Lima
+   (Computrabajo, Bumeran), trabajo remoto (7 fuentes internacionales) y tus alertas de Gmail.
+2. **Tu PC (opcional):** `ejecutar_windows.bat` busca solo en LinkedIn, Indeed y SERVIR, que bloquean
+   a GitHub, y te manda un segundo correo corto ("Job Radar · PC") sin repetir lo del primero.
+
 ## Correr en tu PC con Windows (recomendado para LinkedIn)
 
 1. Instala Python 3 desde <https://www.python.org/downloads/> (marca "Add python.exe to PATH").
@@ -108,7 +115,6 @@ Requiere solo Python 3.9+; no hay que instalar nada.
    (si ya tienes Google Chrome, el radar lo usa directamente).
 2. Copia la carpeta `job-radar` a tu PC, por ejemplo en `C:\job-radar`.
 3. En la carpeta crea `credenciales.bat` con dos líneas: `set GMAIL_USER=tu_correo@gmail.com` y `set GMAIL_APP_PASSWORD=tu_contraseña_de_aplicación`. Ese archivo nunca se sube a GitHub.
-   En `config.json` pon `"local_sources": ["linkedin", "linkedin_remoto", "indeed", "servir"]`.
 4. Doble clic en `ejecutar_windows.bat` para probarlo. Verás abrirse Chrome un momento (Indeed y
    SERVIR) y al final se abre el reporte. Si un sitio pide captcha, ese día se salta.
 5. Para que corra solo: **Programador de tareas → Crear tarea básica → Diariamente 7:30 a. m. →

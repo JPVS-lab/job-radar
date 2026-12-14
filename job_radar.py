@@ -440,14 +440,14 @@ def render_html(jobs, cfg, errors, total):
 </body></html>"""
 
 
-def send_email(html_body, n):
+def send_email(html_body, n, label=""):
     user, pwd = os.environ.get("GMAIL_USER"), os.environ.get("GMAIL_APP_PASSWORD")
     to = os.environ.get("EMAIL_TO") or user
     if not (user and pwd):
         print("Falta GMAIL_USER / GMAIL_APP_PASSWORD; no se envía correo.", file=sys.stderr)
         return
     msg = MIMEMultipart("alternative")
-    msg["Subject"] = f"Job Radar: {n} ofertas nuevas ({NOW:%d/%m})"
+    msg["Subject"] = f"Job Radar{(' · ' + label) if label else ''}: {n} ofertas nuevas ({NOW:%d/%m})"
     msg["From"], msg["To"] = user, to
     msg.attach(MIMEText(html_body, "html", "utf-8"))
     with smtplib.SMTP_SSL("smtp.gmail.com", 465) as s:
@@ -530,7 +530,7 @@ def main():
     for j in picked[:15]:
         print(f"  [{j['score']:2d}] {j['level']:<18} {j['title'][:60]} — {j['company'][:25]} ({j['source']})")
     if args.email and picked:
-        send_email(report, len(picked))
+        send_email(report, len(picked), "PC: LinkedIn, Indeed, SERVIR" if args.only and set(names) <= {"linkedin", "linkedin_remoto", "indeed", "servir"} else "")
 
 
 if __name__ == "__main__":
