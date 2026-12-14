@@ -63,12 +63,13 @@ Si tienes un filtro de Gmail que archiva estas alertas en una etiqueta, pon su n
 
 ## Cómo se ve el reporte
 
-1. **🌎 Remoto en el extranjero / LATAM**: prácticas/intern, junior y "sin nivel indicado" (hasta 45).
-2. **🇵🇪 Perú · remoto o híbrido** (hasta 30).
-3. **🇵🇪 Perú · presencial** (hasta 15, para que no tape lo demás).
+1. **🌎 Trabajo remoto · extranjero / LATAM**: empleos junior y "sin nivel indicado" abiertos a Perú
+   (sin prácticas; hasta 45).
+2. **🎓 Prácticas en Lima · remoto o híbrido** (hasta 40 en total con la siguiente).
+3. **🎓 Prácticas en Lima · presencial** (hasta 15, para que no tape lo demás).
 
-Cada sección tiene su propio cupo, así las prácticas peruanas no desplazan a los remotos. Para ocultar
-las presenciales, en `config.json` deja `"peru_modalidades": ["remoto", "híbrido"]`. Los cupos se cambian
+En Perú solo se muestran prácticas ubicadas en Lima o Callao (o 100% remotas). Para ocultar las
+presenciales, en `config.json` deja `"peru_modalidades": ["remoto", "híbrido"]`. Los cupos se cambian
 con `max_remote`, `max_unleveled`, `max_peru` y `max_peru_presencial`.
 
 ## Qué filtra

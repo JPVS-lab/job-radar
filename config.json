@@ -282,10 +282,10 @@
     "seguridad",
     "practicas",
     "practicante",
-    "trainee",
     "junior",
     "soporte",
-    "python"
+    "python",
+    "qa"
   ],
   "himalayas_queries": [
     "security analyst",
@@ -294,7 +294,9 @@
     "junior developer",
     "it support",
     "python",
-    "automation"
+    "automation",
+    "junior security",
+    "grc"
   ],
   "remotive_categories": [
     "software-dev",
@@ -442,7 +444,7 @@
     "logística",
     "logistica"
   ],
-  "max_unleveled": 25,
+  "max_unleveled": 30,
   "email_alert_days": 3,
   "email_alert_folder": "INBOX",
   "alert_setup_links": {
@@ -461,9 +463,7 @@
     "practicante ti",
     "practicante soporte tecnico",
     "practicante desarrollo de software",
-    "practicante qa",
-    "soporte ti junior",
-    "analista de sistemas junior"
+    "practicante qa"
   ],
   "linkedin_queries": [
     "practicante ciberseguridad",
@@ -474,11 +474,12 @@
   "peru_pages": 1,
   "linkedin_remote_queries": [
     "junior soc analyst",
-    "cybersecurity intern",
     "junior security analyst",
-    "grc analyst junior",
-    "it support junior",
-    "junior qa"
+    "junior cybersecurity",
+    "grc analyst",
+    "it support specialist remote",
+    "junior qa engineer",
+    "junior python developer"
   ],
   "servir_keywords": [
     "practicante",
@@ -494,12 +495,12 @@
     "automatizacion": 1
   },
   "max_remote": 45,
-  "max_peru": 30,
+  "max_peru": 40,
   "max_peru_presencial": 15,
   "peru_modalidades": [
     "remoto",
     "híbrido",
     "presencial"
   ],
-  "_peru_modalidades_ayuda": "Quita 'presencial' de la lista si solo quieres prácticas remotas o híbridas en Perú."
+  "_peru_modalidades_ayuda": "Prácticas en Lima. Quita 'presencial' si solo quieres prácticas remotas o híbridas."
 }
