@@ -530,7 +530,7 @@ def main():
     for j in picked[:15]:
         print(f"  [{j['score']:2d}] {j['level']:<18} {j['title'][:60]} — {j['company'][:25]} ({j['source']})")
     if args.email and picked:
-        send_email(report, len(picked), "PC: Indeed, SERVIR" if args.only and set(names) <= {"linkedin", "linkedin_remoto", "indeed", "servir"} else "")
+        send_email(report, len(picked), "PC: SERVIR" if args.only and set(names) <= {"linkedin", "linkedin_remoto", "indeed", "servir"} else "")
 
 
 if __name__ == "__main__":
