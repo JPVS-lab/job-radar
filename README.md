@@ -20,12 +20,11 @@ en 7 bolsas de empleo con API pública, descarta lo que no te sirve y te manda u
 |---|---|---|
 | Computrabajo | Lee el HTML de `pe.computrabajo.com/trabajo-de-<búsqueda>` | ✅ Funciona desde cualquier lugar |
 | Bumeran | Usa la misma API JSON que carga su web | ✅ Funciona desde cualquier lugar |
-| LinkedIn Perú | Búsqueda pública sin cuenta (`jobs-guest`) | 💻 Solo desde tu PC: bloquea IPs de servidores |
-| LinkedIn remoto extranjero | Misma búsqueda, filtro "remoto" en todo el mundo; luego el radar descarta "solo USA/Europa" | 💻 Solo desde tu PC |
+| LinkedIn (Perú y remoto) | Búsqueda pública sin cuenta (`jobs-guest`) | ⛔ Responde 429 incluso desde casa: usar alertas por correo |
 | Indeed Perú | Abre `pe.indeed.com` en Chrome con Playwright | 💻 Solo desde tu PC en Perú |
 | Talento Perú (SERVIR) | Abre la página de ofertas en Chrome con Playwright | 💻 Solo desde tu PC en Perú · experimental |
 
-Las fuentes 💻 vienen apagadas. En tu PC actívalas en `config.json`:
+Si una fuente falla, revisa `data/debug/` (copia HTML y captura de lo que vio el navegador). Las fuentes 💻 vienen apagadas. En tu PC actívalas en `config.json`:
 `"local_sources": ["linkedin", "linkedin_remoto", "indeed", "servir"]`.
 
 SERVIR es experimental: no pude ver su página desde fuera del Perú. El radar guarda una copia en
@@ -105,8 +104,12 @@ Requiere solo Python 3.9+; no hay que instalar nada.
 
 1. **GitHub (automático):** cada día a las 7:17 a. m. te llega un correo con prácticas en Lima
    (Computrabajo, Bumeran), trabajo remoto (7 fuentes internacionales) y tus alertas de Gmail.
-2. **Tu PC (opcional):** `ejecutar_windows.bat` busca solo en LinkedIn, Indeed y SERVIR, que bloquean
-   a GitHub, y te manda un segundo correo corto ("Job Radar · PC") sin repetir lo del primero.
+2. **Tu PC (opcional):** `ejecutar_windows.bat` busca solo en Indeed y SERVIR, que bloquean a GitHub,
+   y te manda un segundo correo corto ("Job Radar · PC") sin repetir lo del primero.
+3. **LinkedIn:** su búsqueda pública devuelve "429 demasiadas solicitudes" incluso desde casa, así que
+   no se fuerza. Sus ofertas entran por **alertas de LinkedIn** en tu Gmail, que GitHub lee cada día.
+   Crea alertas remotas como *junior SOC analyst*, *junior security analyst*, *IT support* con
+   ubicación **"Latinoamérica"** o **"Todo el mundo"** y filtro **"En remoto"**.
 
 ## Correr en tu PC con Windows (recomendado para LinkedIn)
 

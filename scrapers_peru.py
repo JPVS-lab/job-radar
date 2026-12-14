@@ -203,8 +203,18 @@ def linkedin(queries, max_queries=4, remote_abroad=False):
 DEBUG_DIR = None  # job_radar.py lo apunta a data/debug para guardar copias de las páginas
 
 
-def _browser_pages(urls, headless=False, wait_ms=4000):
-    """Abre cada URL en Chrome/Chromium con Playwright y devuelve (url, page) a una función."""
+BLOCK_PHRASES = ("verify you are human", "verifica que eres", "verificar que eres", "are you a robot",
+                 "eres un robot", "unusual traffic", "tráfico inusual", "access denied", "acceso denegado",
+                 "request blocked", "solicitud bloqueada", "attention required", "checking your browser",
+                 "just a moment", "un momento")
+
+
+def _browser_pages(urls, name, headless=False, wait_ms=4000, ready_selector=None):
+    """Abre cada URL en Chrome/Chromium con Playwright y entrega (url, page, aviso_de_bloqueo).
+
+    Solo mira el TEXTO VISIBLE para detectar bloqueos (muchas páginas normales cargan un script de
+    reCAPTCHA en su código sin pedirte nada). Guarda copia HTML y captura en data/debug/ para revisar.
+    """
     try:
         from playwright.sync_api import sync_playwright
     except ImportError:
@@ -216,14 +226,22 @@ def _browser_pages(urls, headless=False, wait_ms=4000):
             browser = pw.chromium.launch(headless=headless)
         page = browser.new_page(locale="es-PE")
         try:
-            for url in urls:
+            for i, url in enumerate(urls):
                 time.sleep(random.uniform(4, 8))
                 page.goto(url, wait_until="domcontentloaded", timeout=60000)
+                if ready_selector:
+                    try:  # esperar a que carguen los resultados (hasta 20 s)
+                        page.wait_for_selector(ready_selector, timeout=20000)
+                    except Exception:
+                        pass
                 page.wait_for_timeout(wait_ms)
-                body = page.content().lower()
-                if any(w in body for w in ("captcha", "verify you are human", "verifica que eres", "cf-challenge", "access denied")):
-                    raise Blocked("captcha o verificación anti-bots")
-                yield url, page
+                if DEBUG_DIR:
+                    DEBUG_DIR.mkdir(parents=True, exist_ok=True)
+                    (DEBUG_DIR / f"{name}_{i + 1}.html").write_text(page.content(), encoding="utf-8")
+                    page.screenshot(path=str(DEBUG_DIR / f"{name}_{i + 1}.png"))
+                visible = page.inner_text("body").lower()[:5000]
+                hit = next((w for w in BLOCK_PHRASES if w in visible), None)
+                yield url, page, hit
         finally:
             browser.close()
 
@@ -243,8 +261,13 @@ def indeed(queries, headless=False):
     """Busca en pe.indeed.com con un navegador real (solo desde una PC en Perú)."""
     urls = [f"https://pe.indeed.com/jobs?q={urllib.parse.quote_plus(q)}&l=Per%C3%BA&fromage=14&sort=date" for q in queries]
     out, seen = [], set()
-    for url, page in _browser_pages(urls, headless):
-        for j in page.evaluate(INDEED_JS):
+    for url, page, hit in _browser_pages(urls, "indeed", headless, ready_selector="div.job_seen_beacon"):
+        found = page.evaluate(INDEED_JS)
+        if not found and hit:
+            if out:
+                break  # nos quedamos con lo ya obtenido
+            raise Blocked(f"la página muestra '{hit}' (ver data/debug/indeed_*.png)")
+        for j in found:
             if j["jk"] in seen:
                 continue
             seen.add(j["jk"])
@@ -277,13 +300,13 @@ SERVIR_JS = """(kw) => {
 
 def servir(keywords=("practicante", "practicas"), headless=False):
     """Talento Perú (SERVIR): practicas en el Estado. EXPERIMENTAL: guarda una copia de la página
-    en data/debug/servir.html para poder ajustar el lector si cambia el diseño."""
+    y una captura en data/debug/servir_1.* para poder ajustar el lector si cambia el diseño."""
     out, seen = [], set()
-    for _, page in _browser_pages([SERVIR_URL], headless, wait_ms=6000):
-        if DEBUG_DIR:
-            DEBUG_DIR.mkdir(parents=True, exist_ok=True)
-            (DEBUG_DIR / "servir.html").write_text(page.content(), encoding="utf-8")
-        for row in page.evaluate(SERVIR_JS, "|".join(keywords)):
+    for _, page, hit in _browser_pages([SERVIR_URL], "servir", headless, wait_ms=8000):
+        rows = page.evaluate(SERVIR_JS, "|".join(keywords))
+        if not rows and hit:
+            raise Blocked(f"la página muestra '{hit}' (ver data/debug/servir_1.png)")
+        for row in rows:
             lines = [l.strip() for l in re.split(r"[\n\t]+", row["text"]) if l.strip()]
             title = next((l for l in lines if re.search("|".join(keywords), l, re.I)), lines[0])
             entity = next((l for l in lines if re.search(r"ministerio|municipalidad|gobierno|instituto|"
