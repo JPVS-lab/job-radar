@@ -1,0 +1,31 @@
+name: Job Radar diario
+
+on:
+  schedule:
+    - cron: "17 12 * * *"   # todos los días 7:17 a. m. hora de Perú (12:17 UTC)
+  workflow_dispatch: {}      # botón "Run workflow" para ejecutarlo a mano
+
+permissions:
+  contents: write
+
+jobs:
+  radar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Buscar ofertas y enviar correo
+        env:
+          GMAIL_USER: ${{ secrets.GMAIL_USER }}
+          GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
+          EMAIL_TO: ${{ secrets.EMAIL_TO }}
+        run: python job_radar.py --email
+      - name: Guardar ofertas ya vistas (para no repetirlas mañana)
+        run: |
+          git config user.name "job-radar-bot"
+          git config user.email "job-radar-bot@users.noreply.github.com"
+          git add data/seen.json reports/
+          git commit -m "Job Radar $(date -u +%F)" || echo "sin cambios"
+          git push

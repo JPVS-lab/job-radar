@@ -1,0 +1,4 @@
+__pycache__/
+*.pyc
+ejecutar_windows.bat
+data/debug/
