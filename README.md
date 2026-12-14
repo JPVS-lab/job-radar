@@ -93,7 +93,7 @@ Requiere solo Python 3.9+; no hay que instalar nada.
    Luego, en una terminal: `pip install playwright` y `python -m playwright install chromium`
    (si ya tienes Google Chrome, el radar lo usa directamente).
 2. Copia la carpeta `job-radar` a tu PC, por ejemplo en `C:\job-radar`.
-3. Abre `ejecutar_windows.bat` con el Bloc de notas y pon tu correo y contraseña de aplicación.
+3. En la carpeta crea `credenciales.bat` con dos líneas: `set GMAIL_USER=tu_correo@gmail.com` y `set GMAIL_APP_PASSWORD=tu_contraseña_de_aplicación`. Ese archivo nunca se sube a GitHub.
    En `config.json` pon `"local_sources": ["linkedin", "linkedin_remoto", "indeed", "servir"]`.
 4. Doble clic en `ejecutar_windows.bat` para probarlo. Verás abrirse Chrome un momento (Indeed y
    SERVIR) y al final se abre el reporte. Si un sitio pide captcha, ese día se salta.
