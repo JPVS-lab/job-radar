@@ -65,7 +65,12 @@
     "coordinador",
     "coordinadora",
     "supervisor",
-    "especialista senior"
+    "especialista senior",
+    "vice",
+    "president",
+    "vp of",
+    "svp",
+    "evp"
   ],
   "skills": {
     "python": [
@@ -275,7 +280,12 @@
     "estados unidos",
     "canadá",
     "reino unido",
-    "unión europea"
+    "unión europea",
+    "oceania only",
+    "australia only",
+    "(aus)",
+    "emea only",
+    "apac only"
   ],
   "getonbrd_queries": [
     "ciberseguridad",
@@ -442,7 +452,12 @@
     "derecho",
     "contabilidad",
     "logística",
-    "logistica"
+    "logistica",
+    "counsel",
+    "attorney",
+    "abogado",
+    "deal desk",
+    "paralegal"
   ],
   "max_unleveled": 30,
   "email_alert_days": 3,
@@ -502,5 +517,29 @@
     "híbrido",
     "presencial"
   ],
-  "_peru_modalidades_ayuda": "Prácticas en Lima. Quita 'presencial' si solo quieres prácticas remotas o híbridas."
+  "_peru_modalidades_ayuda": "Prácticas en Lima. Quita 'presencial' si solo quieres prácticas remotas o híbridas.",
+  "max_years_experience": 2,
+  "_max_years_ayuda": "Se descartan ofertas cuya descripción pide más años de experiencia que este número.",
+  "entry_titles": [
+    "analyst",
+    "associate",
+    "specialist",
+    "support",
+    "tier 1",
+    "tier 2",
+    "tier i",
+    "tier ii",
+    "technician",
+    "coordinator",
+    "assistant",
+    "analista",
+    "asistente",
+    "técnico",
+    "tecnico",
+    "soporte",
+    "l1",
+    "n1",
+    "n2"
+  ],
+  "unleveled_requires_entry_signal": true
 }

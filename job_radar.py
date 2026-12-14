@@ -86,7 +86,7 @@ def job(source, id_, title, company, url, location="", desc="", tags=None, date=
     return {
         "source": source, "id": f"{source}:{id_}", "title": (title or "").strip(),
         "company": (company or "").strip(), "url": url, "location": location or "",
-        "desc": strip_html(desc)[:4000], "tags": [str(t) for t in (tags or [])],
+        "desc": strip_html(desc)[:15000], "tags": [str(t) for t in (tags or [])],
         "date": to_dt(date), "level_hint": level_hint or "", "loc_status": loc_status,
         "salary": salary or "",
     }
@@ -260,6 +260,18 @@ SOURCES = {
 
 
 # ---------------------------------------------------------------- puntuación
+YEARS_RE = re.compile(
+    r"(?:(?:at least|minimum(?: of)?|mínimo(?: de)?|min\.?)\s+)?(\d{1,2})\s*\+?\s*(?:-|–|to|a)?\s*(?:\d{1,2}\s*)?"
+    r"(?:years?|yrs?|años?)\s+(?:of\s+|de\s+)?(?:[a-z\-/ ]{0,40}?)?(?:experience|experiencia)", re.I)
+ONLY_RE = re.compile(r"\b([a-z][a-z .]{1,30}?)\s+only\b", re.I)
+
+
+def years_required(text):
+    """Menor cantidad de años de experiencia que pide la descripción (None si no dice)."""
+    nums = [int(m.group(1)) for m in YEARS_RE.finditer(text or "") if int(m.group(1)) <= 20]
+    return min(nums) if nums else None
+
+
 def score(j, cfg):
     title = norm(j["title"])
     body = norm(" ".join([j["desc"], " ".join(j["tags"])]))
@@ -289,12 +301,21 @@ def score(j, cfg):
     else:
         j["level"] = "Sin nivel indicado"
 
+    # experiencia: descarta puestos que piden más años de los que aceptas
+    yrs = years_required(j["desc"])
+    if yrs is not None and yrs > cfg.get("max_years_experience", 2):
+        return None
+    j["years"] = yrs
+
     # ubicación
     loc_text = norm(j["location"])
     status = j["loc_status"]
     if status is None:
         if any_term(loc_text, cfg["location_block"]) or any_term(body[:2500], cfg["location_block"]):
             status = "block"
+        elif any(not any_term(m.group(1).lower(), ["latam", "latin america", "americas", "south america", "peru", "worldwide", "anywhere"])
+                 for m in ONLY_RE.finditer(loc_text)):
+            status = "block"  # "Oceania Only", "Asia Only", etc.
         elif any_term(loc_text, cfg["location_ok"]):
             status = "ok"
         elif any_term(loc_text, cfg["title_country_block"]):
@@ -376,7 +397,7 @@ def render_html(jobs, cfg, errors, total):
         return f"""<tr><td style="padding:10px;border-bottom:1px solid #e5e7eb">
 <div style="font-size:15px;font-weight:600"><a href="{html.escape(j['url'] or '#')}" style="color:#1d4ed8;text-decoration:none">{html.escape(j['title'])}</a></div>
 <div style="color:#374151;font-size:13px">{html.escape(j['company'])} · {html.escape(j['location'][:80])}</div>
-<div style="color:#6b7280;font-size:12px;margin-top:3px">{j['level']} · {loc_badge} · {', '.join(AREA_LABELS.get(a, a) for a in j['skills'] if a != 'general_sistemas') or 'Sistemas'}{(' · ' + html.escape(j['salary'])) if j['salary'] else ''} · {date} · vía {j['source']} · puntaje {j['score']}</div>
+<div style="color:#6b7280;font-size:12px;margin-top:3px">{j['level']} · {loc_badge} · {', '.join(AREA_LABELS.get(a, a) for a in j['skills'] if a != 'general_sistemas') or 'Sistemas'}{(' · ' + html.escape(j['salary'])) if j['salary'] else ''}{(' · pide ' + str(j['years']) + ' año(s)') if j.get('years') is not None else ''} · {date} · vía {j['source']} · puntaje {j['score']}</div>
 </td></tr>"""
 
     def table(rows):
@@ -478,6 +499,10 @@ def main():
     picked.sort(key=lambda j: (-j["score"], -(j["date"].timestamp() if j["date"] else 0)))
     # cupos separados para que las prácticas peruanas no desplacen a los remotos (y viceversa)
     remote = [j for j in picked if region(j) == "remoto" and j["level"] != "Prácticas"]
+    if cfg.get("unleveled_requires_entry_signal", True):
+        # "sin nivel indicado" solo si pide <= max_years o el título es de entrada
+        remote = [j for j in remote if j["level"] not in ("Sin nivel indicado", "Posible junior")
+                  or j.get("years") is not None or any_term(norm(j["title"]), cfg["entry_titles"])]
     unleveled = [j for j in remote if j["level"] in ("Sin nivel indicado", "Posible junior")][cfg["max_unleveled"]:]
     remote = [j for j in remote if j not in unleveled][: cfg["max_remote"]]
     allowed = set(cfg.get("peru_modalidades", ["remoto", "híbrido", "presencial"]))

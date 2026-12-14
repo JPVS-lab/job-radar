@@ -79,6 +79,9 @@ con `max_remote`, `max_unleveled`, `max_peru` y `max_peru_presencial`.
   Marca ✅ lo que está abierto a Perú/LATAM/mundo y ❔ lo que hay que verificar.
 - **Área:** solo sistemas (Python, web, Java/C#, BD, soporte/redes, ciberseguridad/auditoría, QA, automatización).
   Descarta marketing, ventas, RR. HH., diseño, etc.
+- **Experiencia:** lee la descripción y descarta las ofertas que piden más de 2 años
+  (`max_years_experience`). En los remotos "sin nivel indicado" solo deja los que piden ≤ 2 años o
+  tienen un título de entrada (analyst, associate, specialist, support…).
 - **Novedad:** ofertas de los últimos 21 días y que no te mostró antes (`data/seen.json`).
 
 Todo se ajusta en `config.json` sin tocar código (palabras clave, días, puntaje mínimo, consultas por fuente).
