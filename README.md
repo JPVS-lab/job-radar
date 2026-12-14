@@ -61,6 +61,16 @@ con un ejemplo y se ajusta.
 Si tienes un filtro de Gmail que archiva estas alertas en una etiqueta, pon su nombre en
 `email_alert_folder` dentro de `config.json` (por defecto `INBOX`).
 
+## Cómo se ve el reporte
+
+1. **🌎 Remoto en el extranjero / LATAM**: prácticas/intern, junior y "sin nivel indicado" (hasta 45).
+2. **🇵🇪 Perú · remoto o híbrido** (hasta 30).
+3. **🇵🇪 Perú · presencial** (hasta 15, para que no tape lo demás).
+
+Cada sección tiene su propio cupo, así las prácticas peruanas no desplazan a los remotos. Para ocultar
+las presenciales, en `config.json` deja `"peru_modalidades": ["remoto", "híbrido"]`. Los cupos se cambian
+con `max_remote`, `max_unleveled`, `max_peru` y `max_peru_presencial`.
+
 ## Qué filtra
 
 - **Nivel:** sube prácticas/intern/trainee y junior/entry; descarta senior, semi senior, mid, lead, manager, architect.

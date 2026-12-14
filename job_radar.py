@@ -305,8 +305,8 @@ def score(j, cfg):
         return None
     if status == "ok":
         s += 3; reasons.append("abierto a Perú/LATAM/mundo")
-    if j["source"] in ("LinkedIn", "Indeed", "Bumeran", "Computrabajo", "Talento Perú (SERVIR)"):
-        s += 1; reasons.append("bolsa peruana")
+    if j["source"] in PERU_SOURCES:
+        s += {"remoto": 3, "híbrido": 2}.get(modality(j), 0)
     j["loc_status"] = status
 
     # habilidades (tope de 5 puntos para que el nivel pese más que la cantidad de tecnologías)
@@ -343,6 +343,23 @@ AREA_LABELS = {"python": "Python", "automatizacion": "Automatización", "web": "
                "ciberseguridad": "Ciberseguridad", "qa": "QA", "general_sistemas": "Sistemas"}
 
 
+PERU_SOURCES = {"Computrabajo", "Bumeran", "LinkedIn", "Indeed", "Talento Perú (SERVIR)"}
+
+
+def region(j):
+    return "peru" if j["source"] in PERU_SOURCES else "remoto"
+
+
+def modality(j):
+    """Modalidad de una oferta peruana según el texto de ubicación."""
+    t = norm(j["location"])
+    if "presencial y remoto" in t or "híbrido" in t or "hibrido" in t:
+        return "híbrido"
+    if "remoto" in t or "remote" in t or "home office" in norm(j["title"]):
+        return "remoto"
+    return "presencial"
+
+
 def render_html(jobs, cfg, errors, total):
     def card(j):
         date = j["date"].strftime("%d/%m") if j["date"] else "—"
@@ -353,13 +370,31 @@ def render_html(jobs, cfg, errors, total):
 <div style="color:#6b7280;font-size:12px;margin-top:3px">{j['level']} · {loc_badge} · {', '.join(AREA_LABELS.get(a, a) for a in j['skills'] if a != 'general_sistemas') or 'Sistemas'}{(' · ' + html.escape(j['salary'])) if j['salary'] else ''} · {date} · vía {j['source']} · puntaje {j['score']}</div>
 </td></tr>"""
 
-    groups = [("🎓 Prácticas", [j for j in jobs if j["level"] == "Prácticas"]),
-              ("🌱 Junior / Entry level", [j for j in jobs if j["level"] == "Junior"]),
-              ("🌎 Otras remotas que encajan con tu perfil", [j for j in jobs if j["level"] not in ("Prácticas", "Junior")])]
+    def table(rows):
+        return '<table style="width:100%;border-collapse:collapse">' + "".join(card(j) for j in rows) + "</table>"
+
+    def h2(text):
+        return f'<h2 style="font-size:18px;margin:26px 0 4px;padding:6px 8px;background:#eef2ff;border-radius:6px">{text}</h2>'
+
+    def h3(text):
+        return f'<h3 style="font-size:15px;margin:14px 0 4px;color:#374151">{text}</h3>'
+
+    remote = [j for j in jobs if region(j) == "remoto"]
+    peru = [j for j in jobs if region(j) == "peru"]
     sections = ""
-    for name, g in groups:
-        if g:
-            sections += f'<h2 style="font-size:17px;margin:22px 0 6px">{name} ({len(g)})</h2><table style="width:100%;border-collapse:collapse">' + "".join(card(j) for j in g) + "</table>"
+    if remote:
+        sections += h2(f"🌎 Remoto en el extranjero / LATAM ({len(remote)})")
+        for name, lv in (("🎓 Prácticas / Intern", ("Prácticas",)), ("🌱 Junior / Entry level", ("Junior",)),
+                         ("💼 Sin nivel indicado (revisa requisitos)", ("Sin nivel indicado", "Posible junior"))):
+            g = [j for j in remote if j["level"] in lv]
+            if g:
+                sections += h3(f"{name} ({len(g)})") + table(g)
+    flex = [j for j in peru if modality(j) in ("remoto", "híbrido")]
+    onsite = [j for j in peru if modality(j) == "presencial"]
+    if flex:
+        sections += h2(f"🇵🇪 Perú · remoto o híbrido ({len(flex)})") + table(flex)
+    if onsite:
+        sections += h2(f"🇵🇪 Perú · presencial ({len(onsite)})") + table(onsite)
     if not jobs:
         sections = "<p>No hubo ofertas nuevas que encajen hoy.</p>"
     links = "".join(f'<li><a href="{html.escape(u)}">{html.escape(n)}</a></li>' for n, u in cfg["manual_links"].items())
@@ -432,8 +467,15 @@ def main():
     if not args.all:
         picked = [j for j in picked if j["id"] not in seen]
     picked.sort(key=lambda j: (-j["score"], -(j["date"].timestamp() if j["date"] else 0)))
-    unleveled = [j for j in picked if j["level"] in ("Sin nivel indicado", "Posible junior")][cfg["max_unleveled"]:]
-    picked = [j for j in picked if j not in unleveled][: cfg["max_results"]]
+    # cupos separados para que las prácticas peruanas no desplacen a los remotos (y viceversa)
+    remote = [j for j in picked if region(j) == "remoto"]
+    unleveled = [j for j in remote if j["level"] in ("Sin nivel indicado", "Posible junior")][cfg["max_unleveled"]:]
+    remote = [j for j in remote if j not in unleveled][: cfg["max_remote"]]
+    allowed = set(cfg.get("peru_modalidades", ["remoto", "híbrido", "presencial"]))
+    peru = [j for j in picked if region(j) == "peru" and modality(j) in allowed]
+    onsite = [j for j in peru if modality(j) == "presencial"][cfg["max_peru_presencial"]:]
+    peru = [j for j in peru if j not in onsite][: cfg["max_peru"]]
+    picked = remote + peru
 
     report = render_html(picked, cfg, errors, len(uniq))
     (ROOT / "reports").mkdir(exist_ok=True)

@@ -1,7 +1,6 @@
 {
   "min_score": 7,
   "max_age_days": 21,
-  "max_results": 60,
   "level_internship": [
     "practicante",
     "practicas",
@@ -443,7 +442,7 @@
     "logística",
     "logistica"
   ],
-  "max_unleveled": 15,
+  "max_unleveled": 25,
   "email_alert_days": 3,
   "email_alert_folder": "INBOX",
   "alert_setup_links": {
@@ -493,5 +492,14 @@
     "soporte_redes": 1,
     "python": 1,
     "automatizacion": 1
-  }
+  },
+  "max_remote": 45,
+  "max_peru": 30,
+  "max_peru_presencial": 15,
+  "peru_modalidades": [
+    "remoto",
+    "híbrido",
+    "presencial"
+  ],
+  "_peru_modalidades_ayuda": "Quita 'presencial' de la lista si solo quieres prácticas remotas o híbridas en Perú."
 }
