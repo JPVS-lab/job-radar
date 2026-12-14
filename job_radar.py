@@ -230,12 +230,12 @@ def src_correo(cfg):
     return out
 
 
-def _peru(fn_name, queries_key, **kw):
+def _peru(fn_name, queries_key, opts=None, **kw):
     def run(cfg):
         import scrapers_peru as sp
         fn = getattr(sp, fn_name)
         try:
-            items = fn(cfg[queries_key], **kw(cfg) if callable(kw) else kw)
+            items = fn(cfg[queries_key], **{**kw, **(opts(cfg) if opts else {})})
         except sp.Blocked as e:
             raise RuntimeError(f"bloqueado por el sitio ({e}); se reintenta mañana")
         return [job(i["source"], i["id"], i["title"], i["company"], i["url"], i["location"], i["desc"],
@@ -249,8 +249,9 @@ SOURCES = {
     "correo": src_correo,
     "computrabajo": _peru("computrabajo", "peru_queries", pages=1),
     "bumeran": _peru("bumeran", "peru_queries", pages=1),
-    "linkedin": _peru("linkedin", "linkedin_queries"),
-    "linkedin_remoto": _peru("linkedin", "linkedin_remote_queries", remote_abroad=True),
+    "linkedin": _peru("linkedin", "linkedin_queries", lambda c: {"max_queries": c.get("linkedin_max_queries", 1)}),
+    "linkedin_remoto": _peru("linkedin", "linkedin_remote_queries",
+                             lambda c: {"max_queries": c.get("linkedin_max_queries", 1), "remote_abroad": True}),
     "indeed": _peru("indeed", "peru_queries", headless=False),
     "servir": _peru("servir", "servir_keywords", headless=False),
     "remoteok": src_remoteok, "remotive": src_remotive, "wwr": src_wwr,
@@ -477,6 +478,9 @@ def main():
         n for n in SOURCES if n not in ("indeed", "servir", "linkedin", "linkedin_remoto") or n in cfg.get("local_sources", [])]
     all_jobs, errors = [], []
     for name in names:
+        if name == "linkedin_remoto" and any(e.startswith("linkedin:") for e in errors):
+            print(f"{name:10s} omitido: LinkedIn ya bloqueó hoy, no se insiste")
+            continue
         try:
             got = SOURCES[name](cfg)
             print(f"{name:10s} {len(got):4d} ofertas")
@@ -530,7 +534,7 @@ def main():
     for j in picked[:15]:
         print(f"  [{j['score']:2d}] {j['level']:<18} {j['title'][:60]} — {j['company'][:25]} ({j['source']})")
     if args.email and picked:
-        send_email(report, len(picked), "PC: SERVIR" if args.only and set(names) <= {"linkedin", "linkedin_remoto", "indeed", "servir"} else "")
+        send_email(report, len(picked), "PC: SERVIR + LinkedIn" if args.only and set(names) <= {"linkedin", "linkedin_remoto", "indeed", "servir"} else "")
 
 
 if __name__ == "__main__":

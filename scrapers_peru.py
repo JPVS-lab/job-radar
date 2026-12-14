@@ -150,7 +150,7 @@ LINKEDIN_PERU_GEOID = "102927786"
 LINKEDIN_WORLDWIDE_GEOID = "92000000"
 
 
-def linkedin(queries, max_queries=4, remote_abroad=False):
+def linkedin(queries, max_queries=1, remote_abroad=False, rotate=True):
     """Búsqueda pública de empleos de LinkedIn (la que se ve sin iniciar sesión).
 
     LinkedIn bloquea rápido las IP de servidores en la nube (GitHub Actions incluido).
@@ -158,6 +158,9 @@ def linkedin(queries, max_queries=4, remote_abroad=False):
     Si bloquea, se devuelven las ofertas obtenidas hasta ese momento.
     """
     out, seen = [], set()
+    if rotate and queries:  # cada día otra búsqueda: pocas consultas diarias, pero en una semana se cubren todas
+        start = (dt.date.today().toordinal() * max_queries) % len(queries)
+        queries = (queries[start:] + queries[:start])
     for q in queries[:max_queries]:
         if remote_abroad:  # remotos en cualquier país; los filtros del radar descartan "solo USA", etc.
             params = {"keywords": q, "geoId": LINKEDIN_WORLDWIDE_GEOID, "location": "Worldwide", "f_WT": "2"}
@@ -167,7 +170,7 @@ def linkedin(queries, max_queries=4, remote_abroad=False):
         params = urllib.parse.urlencode(params)
         try:
             page = _get(f"https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?{params}",
-                        min_wait=8, max_wait=15)
+                        min_wait=20, max_wait=40)
         except Blocked:
             if out:
                 break  # nos quedamos con lo que ya tenemos

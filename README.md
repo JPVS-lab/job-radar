@@ -20,7 +20,7 @@ en 7 bolsas de empleo con API pública, descarta lo que no te sirve y te manda u
 |---|---|---|
 | Computrabajo | Lee el HTML de `pe.computrabajo.com/trabajo-de-<búsqueda>` | ✅ Funciona desde cualquier lugar |
 | Bumeran | Usa la misma API JSON que carga su web | ✅ Funciona desde cualquier lugar |
-| LinkedIn (Perú y remoto) | Búsqueda pública sin cuenta (`jobs-guest`) | ⛔ Responde 429 incluso desde casa: usar alertas por correo |
+| LinkedIn (Perú y remoto) | Búsqueda pública sin cuenta (`jobs-guest`) | 💻 Desde tu PC en modo prudente (1 búsqueda Lima + 1 remota al día, rotando; si da 429 se detiene hasta mañana). Fuente principal: alertas por correo |
 | Indeed Perú | Abre `pe.indeed.com` en Chrome con Playwright | ⛔ Cloudflare pide captcha al navegador automatizado: usar alertas de Indeed por correo |
 | Talento Perú (SERVIR) | Abre la página de ofertas en Chrome con Playwright | 💻 Solo desde tu PC en Perú · experimental |
 
@@ -31,7 +31,7 @@ SERVIR es experimental: no pude ver su página desde fuera del Perú. El radar g
 `data/debug/servir.html` cada vez que corre; si las ofertas salen mal, mándame ese archivo y se ajusta.
 
 Reglas que respeta: solo páginas públicas, **nunca con tu cuenta** (LinkedIn restringe cuentas que
-automatizan), pausas aleatorias entre consultas (3–6 s; 8–15 s en LinkedIn), una ejecución al día, y si
+automatizan), pausas aleatorias entre consultas (3–6 s; 20–40 s en LinkedIn), una ejecución al día, y si
 un sitio bloquea o pide captcha se detiene ese sitio ese día, sin intentar saltarse la protección.
 Correr desde tu PC no es evadir nada: es el mismo acceso que haces al buscar empleo en tu navegador. Las búsquedas están en
 `peru_queries` y `linkedin_queries` de `config.json`. Revisar las condiciones de uso de cada sitio es tu
