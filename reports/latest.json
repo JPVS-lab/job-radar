@@ -1,93 +1,179 @@
 [
  {
   "source": "Himalayas",
-  "id": "Himalayas:https://himalayas.app/companies/talenttekpro/jobs/junior-full-stack-enineer",
-  "title": "Junior Full stack enineer",
-  "company": "TalentTekPro",
-  "url": "https://himalayas.app/companies/talenttekpro/jobs/junior-full-stack-enineer?utm_source=api",
-  "location": "Albania, Andorra, Argentina, Austria, Belarus",
+  "id": "Himalayas:https://himalayas.app/companies/wow-remote-teams/jobs/it-help-desk-associate-level-1-2",
+  "title": "IT Help Desk Associate (Level 1/2)",
+  "company": "WOW Remote Teams",
+  "url": "https://himalayas.app/companies/wow-remote-teams/jobs/it-help-desk-associate-level-1-2?utm_source=api",
+  "location": "Anguilla, Antigua and Barbuda, Argentina, Aruba, Bahamas",
   "tags": [
-   "Full-Stack-Developer",
-   "Software-Engineer",
-   "Front-End-Developer",
-   "Backend-Engineer",
-   "Web-Developer"
+   "Help-Desk-Associate",
+   "Technical-Support-Specialist",
+   "IT-Support-Technician",
+   "Service-Desk-Analyst",
+   "Help-Desk-Technician",
+   "Service-Desk-Associate",
+   "IT-Help-Desk-Specialist",
+   "IT-Support-Associate",
+   "IT-Helpdesk-Technician",
+   "Technology-Support-Associate"
   ],
-  "date": "2026-12-05T17:11:18+00:00",
+  "date": "2026-12-14T19:31:11+00:00",
+  "level_hint": "Entry-level, Mid-level",
+  "loc_status": "ok",
+  "salary": "",
+  "level": "Junior",
+  "years": null,
+  "skills": [
+   "general_sistemas",
+   "soporte_redes"
+  ],
+  "score": 17,
+  "reasons": [
+   "junior/entry",
+   "abierto a Perú/LATAM/mundo",
+   "reciente"
+  ]
+ },
+ {
+  "source": "Himalayas",
+  "id": "Himalayas:https://himalayas.app/companies/appetiser-apps/jobs/junior-full-stack-developer",
+  "title": "Junior Full-Stack Developer",
+  "company": "Appetiser Apps",
+  "url": "https://himalayas.app/companies/appetiser-apps/jobs/junior-full-stack-developer?utm_source=api",
+  "location": "Worldwide",
+  "tags": [
+   "Fullstack-Development",
+   "Web-Development",
+   "Frontend-Development",
+   "Backend-Development",
+   "Junior-Development",
+   "Vue.Js-Development",
+   "Software-Engineer"
+  ],
+  "date": "2026-12-15T00:02:49+00:00",
   "level_hint": "Entry-level",
   "loc_status": "ok",
-  "salary": "USD 50,000–100,000/annual",
+  "salary": "AUD 420–600/monthly",
   "level": "Junior",
+  "years": 1,
   "skills": [
+   "general_sistemas",
    "web",
    "java_csharp",
    "datos_bd",
    "soporte_redes",
+   "qa"
+  ],
+  "score": 16,
+  "reasons": [
+   "junior/entry",
+   "abierto a Perú/LATAM/mundo",
+   "reciente"
+  ]
+ },
+ {
+  "source": "We Work Remotely",
+  "id": "We Work Remotely:https://weworkremotely.com/remote-jobs/mercury-software-engineer-product",
+  "title": "Software Engineer - Product",
+  "company": "Mercury",
+  "url": "https://weworkremotely.com/remote-jobs/mercury-software-engineer-product?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+  "location": "Anywhere in the World",
+  "tags": [
+   "Full-Stack Programming"
+  ],
+  "date": "2026-12-09T18:32:26+00:00",
+  "level_hint": "",
+  "loc_status": "ok",
+  "salary": "",
+  "level": "Sin nivel indicado",
+  "years": 1,
+  "skills": [
+   "general_sistemas",
+   "web",
+   "java_csharp",
+   "datos_bd"
+  ],
+  "score": 8,
+  "reasons": [
+   "abierto a Perú/LATAM/mundo"
+  ]
+ },
+ {
+  "source": "We Work Remotely",
+  "id": "We Work Remotely:https://weworkremotely.com/remote-jobs/mercury-software-engineer-ai-experiences",
+  "title": "Software Engineer - AI Experiences",
+  "company": "Mercury",
+  "url": "https://weworkremotely.com/remote-jobs/mercury-software-engineer-ai-experiences?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+  "location": "Anywhere in the World",
+  "tags": [
+   "Full-Stack Programming"
+  ],
+  "date": "2026-12-09T06:02:04+00:00",
+  "level_hint": "",
+  "loc_status": "ok",
+  "salary": "",
+  "level": "Sin nivel indicado",
+  "years": 1,
+  "skills": [
+   "general_sistemas",
+   "datos_bd",
+   "web",
+   "java_csharp",
+   "ciberseguridad"
+  ],
+  "score": 8,
+  "reasons": [
+   "abierto a Perú/LATAM/mundo"
+  ]
+ },
+ {
+  "source": "We Work Remotely",
+  "id": "We Work Remotely:https://weworkremotely.com/remote-jobs/databricks-associate-forward-deployed-engineer-fde",
+  "title": "Associate Forward Deployed Engineer (FDE)",
+  "company": "Databricks",
+  "url": "https://weworkremotely.com/remote-jobs/databricks-associate-forward-deployed-engineer-fde?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+  "location": "Anywhere in the World",
+  "tags": [
+   "DevOps and Sysadmin"
+  ],
+  "date": "2026-12-04T06:04:10+00:00",
+  "level_hint": "",
+  "loc_status": "ok",
+  "salary": "",
+  "level": "Sin nivel indicado",
+  "years": 2,
+  "skills": [
+   "python",
+   "web",
+   "java_csharp",
+   "datos_bd",
+   "soporte_redes",
+   "ciberseguridad",
    "qa",
    "general_sistemas"
   ],
-  "score": 15,
+  "score": 8,
   "reasons": [
-   "junior/entry",
    "abierto a Perú/LATAM/mundo"
   ]
  },
  {
-  "source": "Himalayas",
-  "id": "Himalayas:https://himalayas.app/companies/hire-hangar/jobs/msp-technical-support-specialist-3009611758",
-  "title": "MSP Technical Support Specialist",
-  "company": "Hire Hangar",
-  "url": "https://himalayas.app/companies/hire-hangar/jobs/msp-technical-support-specialist-3009611758?utm_source=api",
-  "location": "Argentina, Chile, Colombia, Dominican Republic, Ecuador",
+  "source": "We Work Remotely",
+  "id": "We Work Remotely:https://weworkremotely.com/remote-jobs/carrot-software-engineer",
+  "title": "Software Engineer",
+  "company": "Carrot",
+  "url": "https://weworkremotely.com/remote-jobs/carrot-software-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+  "location": "Anywhere in the World",
   "tags": [
-   "MSP-Support-Specialist",
-   "MSP-Support-Engineer",
-   "MSP-Technician",
-   "MSP-Technical-Support",
-   "Technical-Support-Specialist",
-   "MSP-Specialist",
-   "Technical-Support-Technician",
-   "IT-Support-Specialist",
-   "IT-Support-Technician"
+   "Full-Stack Programming"
   ],
-  "date": "2026-12-04T23:44:14+00:00",
-  "level_hint": "Entry-level, Mid-level",
+  "date": "2026-12-02T18:32:55+00:00",
+  "level_hint": "",
   "loc_status": "ok",
-  "salary": "USD 800–1,000/monthly",
-  "level": "Junior",
-  "skills": [
-   "soporte_redes",
-   "general_sistemas"
-  ],
-  "score": 15,
-  "reasons": [
-   "junior/entry",
-   "abierto a Perú/LATAM/mundo"
-  ]
- },
- {
-  "source": "Himalayas",
-  "id": "Himalayas:https://himalayas.app/companies/syd-life-ai/jobs/junior-software-engineer",
-  "title": "Junior Software Engineer",
-  "company": "Syd Life AI",
-  "url": "https://himalayas.app/companies/syd-life-ai/jobs/junior-software-engineer?utm_source=api",
-  "location": "Worldwide",
-  "tags": [
-   "Junior-Backend-Software-Engineer",
-   "Junior-Software-Development",
-   "Software-Engineer",
-   "Developer",
-   "Software-Developer",
-   "Principal-Software-Engineer",
-   "Full-Stack-Engineer",
-   "Software-Engineer-TypeScript",
-   "Product-Engineer"
-  ],
-  "date": "2026-11-23T00:20:27+00:00",
-  "level_hint": "Mid-level",
-  "loc_status": "ok",
-  "salary": "USD 25,000–40,000/annual",
-  "level": "Junior",
+  "salary": "",
+  "level": "Sin nivel indicado",
+  "years": 2,
   "skills": [
    "general_sistemas",
    "web",
@@ -96,975 +182,215 @@
    "soporte_redes",
    "ciberseguridad"
   ],
-  "score": 15,
+  "score": 8,
   "reasons": [
-   "junior/entry",
    "abierto a Perú/LATAM/mundo"
   ]
  },
  {
-  "source": "Jobicy",
-  "id": "Jobicy:161678",
-  "title": "Linux Cryptography and Security Engineer",
-  "company": "Canonical",
-  "url": "https://jobicy.com/jobs/161678-linux-cryptography-and-security-engineer",
-  "location": "Anywhere",
-  "tags": [
-   "Cybersecurity"
-  ],
-  "date": "2026-12-13T03:32:00+00:00",
-  "level_hint": "Any",
-  "loc_status": "ok",
-  "salary": "",
-  "level": "Sin nivel indicado",
-  "skills": [
-   "general_sistemas",
-   "ciberseguridad",
-   "soporte_redes",
-   "python",
-   "automatizacion"
-  ],
-  "score": 13,
-  "reasons": [
-   "abierto a Perú/LATAM/mundo",
-   "reciente"
-  ]
- },
- {
   "source": "We Work Remotely",
-  "id": "We Work Remotely:https://weworkremotely.com/remote-jobs/coinbase-security-engineer-infrastructure",
-  "title": "Security Engineer, Infrastructure",
-  "company": "Coinbase",
-  "url": "https://weworkremotely.com/remote-jobs/coinbase-security-engineer-infrastructure?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+  "id": "We Work Remotely:https://weworkremotely.com/remote-jobs/keeper-security-training-specialist",
+  "title": "Training Specialist",
+  "company": "Keeper Security",
+  "url": "https://weworkremotely.com/remote-jobs/keeper-security-training-specialist?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
   "location": "Anywhere in the World",
   "tags": [
    "DevOps and Sysadmin"
   ],
-  "date": "2026-12-12T18:30:53+00:00",
+  "date": "2026-12-11T18:32:42+00:00",
   "level_hint": "",
   "loc_status": "ok",
   "salary": "",
   "level": "Sin nivel indicado",
+  "years": 1,
   "skills": [
-   "general_sistemas",
-   "ciberseguridad",
-   "soporte_redes",
-   "automatizacion",
-   "datos_bd"
-  ],
-  "score": 13,
-  "reasons": [
-   "abierto a Perú/LATAM/mundo",
-   "reciente"
-  ]
- },
- {
-  "source": "Himalayas",
-  "id": "Himalayas:https://himalayas.app/companies/sek-security-ecosystem-knowledge/jobs/analista-jr",
-  "title": "Analista Jr",
-  "company": "SEK - Security Ecosystem Knowledge",
-  "url": "https://himalayas.app/companies/sek-security-ecosystem-knowledge/jobs/analista-jr?utm_source=api",
-  "location": "Peru",
-  "tags": [
-   "Cybersecurity-Analyst",
-   "Security-Operations-Center-Analyst",
-   "SOC-Analyst",
-   "Security-Analyst"
-  ],
-  "date": "2026-12-03T21:42:09+00:00",
-  "level_hint": "Entry-level",
-  "loc_status": "ok",
-  "salary": "",
-  "level": "Junior",
-  "skills": [
+   "datos_bd",
    "soporte_redes",
    "ciberseguridad",
    "general_sistemas"
   ],
-  "score": 13,
-  "reasons": [
-   "junior/entry",
-   "abierto a Perú/LATAM/mundo"
-  ]
- },
- {
-  "source": "We Work Remotely",
-  "id": "We Work Remotely:https://weworkremotely.com/remote-jobs/tailscale-security-software-engineer-1",
-  "title": "Security Software Engineer",
-  "company": "Tailscale",
-  "url": "https://weworkremotely.com/remote-jobs/tailscale-security-software-engineer-1?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-  "location": "Anywhere in the World",
-  "tags": [
-   "Full-Stack Programming"
-  ],
-  "date": "2026-12-09T18:31:26+00:00",
-  "level_hint": "",
-  "loc_status": "ok",
-  "salary": "",
-  "level": "Sin nivel indicado",
-  "skills": [
-   "general_sistemas",
-   "ciberseguridad",
-   "soporte_redes",
-   "qa"
-  ],
-  "score": 12,
+  "score": 7,
   "reasons": [
    "abierto a Perú/LATAM/mundo"
   ]
  },
  {
   "source": "We Work Remotely",
-  "id": "We Work Remotely:https://weworkremotely.com/remote-jobs/coinbase-security-engineer-corporate-security",
-  "title": "Security Engineer, Corporate Security",
-  "company": "Coinbase",
-  "url": "https://weworkremotely.com/remote-jobs/coinbase-security-engineer-corporate-security?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+  "id": "We Work Remotely:https://weworkremotely.com/remote-jobs/keeper-security-implementation-specialist",
+  "title": "Implementation Specialist",
+  "company": "Keeper Security",
+  "url": "https://weworkremotely.com/remote-jobs/keeper-security-implementation-specialist?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
   "location": "Anywhere in the World",
   "tags": [
    "DevOps and Sysadmin"
-  ],
-  "date": "2026-12-08T06:03:09+00:00",
-  "level_hint": "",
-  "loc_status": "ok",
-  "salary": "",
-  "level": "Sin nivel indicado",
-  "skills": [
-   "general_sistemas",
-   "ciberseguridad",
-   "datos_bd",
-   "soporte_redes"
-  ],
-  "score": 12,
-  "reasons": [
-   "abierto a Perú/LATAM/mundo"
-  ]
- },
- {
-  "source": "We Work Remotely",
-  "id": "We Work Remotely:https://weworkremotely.com/remote-jobs/anthropic-security-engineer-rf-and-technical-surveillance-countermeasures",
-  "title": "Security Engineer, RF and Technical Surveillance Countermeasures",
-  "company": "Anthropic",
-  "url": "https://weworkremotely.com/remote-jobs/anthropic-security-engineer-rf-and-technical-surveillance-countermeasures?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-  "location": "Anywhere in the World",
-  "tags": [
-   "DevOps and Sysadmin"
-  ],
-  "date": "2026-12-07T06:01:52+00:00",
-  "level_hint": "",
-  "loc_status": "ok",
-  "salary": "",
-  "level": "Sin nivel indicado",
-  "skills": [
-   "general_sistemas",
-   "ciberseguridad",
-   "automatizacion",
-   "datos_bd",
-   "soporte_redes"
-  ],
-  "score": 12,
-  "reasons": [
-   "abierto a Perú/LATAM/mundo"
-  ]
- },
- {
-  "source": "We Work Remotely",
-  "id": "We Work Remotely:https://weworkremotely.com/remote-jobs/anthropic-security-engineer-offensive-security",
-  "title": "Security Engineer, Offensive Security",
-  "company": "Anthropic",
-  "url": "https://weworkremotely.com/remote-jobs/anthropic-security-engineer-offensive-security?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-  "location": "Anywhere in the World",
-  "tags": [
-   "DevOps and Sysadmin"
-  ],
-  "date": "2026-12-07T06:01:52+00:00",
-  "level_hint": "",
-  "loc_status": "ok",
-  "salary": "",
-  "level": "Sin nivel indicado",
-  "skills": [
-   "general_sistemas",
-   "ciberseguridad",
-   "python",
-   "datos_bd",
-   "soporte_redes",
-   "qa"
-  ],
-  "score": 12,
-  "reasons": [
-   "abierto a Perú/LATAM/mundo"
-  ]
- },
- {
-  "source": "We Work Remotely",
-  "id": "We Work Remotely:https://weworkremotely.com/remote-jobs/stripe-offensive-security-engineer",
-  "title": "Offensive Security Engineer",
-  "company": "Stripe",
-  "url": "https://weworkremotely.com/remote-jobs/stripe-offensive-security-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-  "location": "Anywhere in the World",
-  "tags": [
-   "DevOps and Sysadmin"
-  ],
-  "date": "2026-12-06T18:33:16+00:00",
-  "level_hint": "",
-  "loc_status": "ok",
-  "salary": "",
-  "level": "Sin nivel indicado",
-  "skills": [
-   "general_sistemas",
-   "ciberseguridad",
-   "automatizacion",
-   "datos_bd",
-   "soporte_redes",
-   "qa"
-  ],
-  "score": 12,
-  "reasons": [
-   "abierto a Perú/LATAM/mundo"
-  ]
- },
- {
-  "source": "We Work Remotely",
-  "id": "We Work Remotely:https://weworkremotely.com/remote-jobs/zscaler-information-security-engineer",
-  "title": "Information Security Engineer",
-  "company": "Zscaler",
-  "url": "https://weworkremotely.com/remote-jobs/zscaler-information-security-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-  "location": "Anywhere in the World",
-  "tags": [
-   "DevOps and Sysadmin"
-  ],
-  "date": "2026-12-05T06:02:11+00:00",
-  "level_hint": "",
-  "loc_status": "ok",
-  "salary": "",
-  "level": "Sin nivel indicado",
-  "skills": [
-   "general_sistemas",
-   "ciberseguridad",
-   "automatizacion",
-   "datos_bd",
-   "soporte_redes"
-  ],
-  "score": 12,
-  "reasons": [
-   "abierto a Perú/LATAM/mundo"
-  ]
- },
- {
-  "source": "We Work Remotely",
-  "id": "We Work Remotely:https://weworkremotely.com/remote-jobs/veracode-ai-security-engineer",
-  "title": "AI Security Engineer",
-  "company": "Veracode",
-  "url": "https://weworkremotely.com/remote-jobs/veracode-ai-security-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-  "location": "Anywhere in the World",
-  "tags": [
-   "DevOps and Sysadmin"
-  ],
-  "date": "2026-12-02T18:32:15+00:00",
-  "level_hint": "",
-  "loc_status": "ok",
-  "salary": "",
-  "level": "Sin nivel indicado",
-  "skills": [
-   "general_sistemas",
-   "ciberseguridad",
-   "datos_bd",
-   "python",
-   "automatizacion",
-   "soporte_redes",
-   "qa"
-  ],
-  "score": 12,
-  "reasons": [
-   "abierto a Perú/LATAM/mundo"
-  ]
- },
- {
-  "source": "We Work Remotely",
-  "id": "We Work Remotely:https://weworkremotely.com/remote-jobs/dropbox-security-engineer-offensive-security-1",
-  "title": "Security Engineer, Offensive Security",
-  "company": "Dropbox",
-  "url": "https://weworkremotely.com/remote-jobs/dropbox-security-engineer-offensive-security-1?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-  "location": "Anywhere in the World",
-  "tags": [
-   "DevOps and Sysadmin"
-  ],
-  "date": "2026-11-30T18:31:38+00:00",
-  "level_hint": "",
-  "loc_status": "ok",
-  "salary": "",
-  "level": "Sin nivel indicado",
-  "skills": [
-   "general_sistemas",
-   "ciberseguridad",
-   "automatizacion",
-   "datos_bd",
-   "soporte_redes",
-   "qa"
-  ],
-  "score": 12,
-  "reasons": [
-   "abierto a Perú/LATAM/mundo"
-  ]
- },
- {
-  "source": "We Work Remotely",
-  "id": "We Work Remotely:https://weworkremotely.com/remote-jobs/vercel-security-software-engineer-detection-response",
-  "title": "Security Software Engineer, Detection & Response",
-  "company": "Vercel",
-  "url": "https://weworkremotely.com/remote-jobs/vercel-security-software-engineer-detection-response?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-  "location": "Anywhere in the World",
-  "tags": [
-   "DevOps and Sysadmin"
-  ],
-  "date": "2026-11-30T06:03:24+00:00",
-  "level_hint": "",
-  "loc_status": "ok",
-  "salary": "",
-  "level": "Sin nivel indicado",
-  "skills": [
-   "general_sistemas",
-   "ciberseguridad",
-   "python",
-   "automatizacion",
-   "datos_bd",
-   "soporte_redes"
-  ],
-  "score": 12,
-  "reasons": [
-   "abierto a Perú/LATAM/mundo"
-  ]
- },
- {
-  "source": "We Work Remotely",
-  "id": "We Work Remotely:https://weworkremotely.com/remote-jobs/zscaler-insider-risk-security-engineer",
-  "title": "Insider Risk Security Engineer",
-  "company": "Zscaler",
-  "url": "https://weworkremotely.com/remote-jobs/zscaler-insider-risk-security-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-  "location": "Anywhere in the World",
-  "tags": [
-   "DevOps and Sysadmin"
-  ],
-  "date": "2026-11-30T06:02:34+00:00",
-  "level_hint": "",
-  "loc_status": "ok",
-  "salary": "",
-  "level": "Sin nivel indicado",
-  "skills": [
-   "general_sistemas",
-   "ciberseguridad",
-   "python",
-   "automatizacion",
-   "web",
-   "datos_bd",
-   "soporte_redes"
-  ],
-  "score": 12,
-  "reasons": [
-   "abierto a Perú/LATAM/mundo"
-  ]
- },
- {
-  "source": "We Work Remotely",
-  "id": "We Work Remotely:https://weworkremotely.com/remote-jobs/glean-platform-security-engineer",
-  "title": "Platform Security Engineer",
-  "company": "Glean",
-  "url": "https://weworkremotely.com/remote-jobs/glean-platform-security-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-  "location": "Anywhere in the World",
-  "tags": [
-   "Full-Stack Programming"
   ],
   "date": "2026-11-29T06:03:03+00:00",
   "level_hint": "",
   "loc_status": "ok",
   "salary": "",
   "level": "Sin nivel indicado",
+  "years": 2,
   "skills": [
-   "general_sistemas",
-   "ciberseguridad",
    "datos_bd",
    "soporte_redes",
-   "qa"
+   "ciberseguridad",
+   "general_sistemas"
   ],
-  "score": 12,
+  "score": 7,
   "reasons": [
    "abierto a Perú/LATAM/mundo"
   ]
  },
  {
-  "source": "We Work Remotely",
-  "id": "We Work Remotely:https://weworkremotely.com/remote-jobs/abnormal-compliance-trust-analyst",
-  "title": "Compliance Trust Analyst",
-  "company": "Abnormal",
-  "url": "https://weworkremotely.com/remote-jobs/abnormal-compliance-trust-analyst?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-  "location": "Anywhere in the World",
-  "tags": [
-   "DevOps and Sysadmin"
-  ],
-  "date": "2026-11-26T06:00:58+00:00",
-  "level_hint": "",
-  "loc_status": "ok",
-  "salary": "",
-  "level": "Sin nivel indicado",
-  "skills": [
-   "ciberseguridad",
-   "datos_bd",
-   "soporte_redes",
-   "general_sistemas"
-  ],
-  "score": 12,
-  "reasons": [
-   "abierto a Perú/LATAM/mundo"
-  ]
- },
- {
-  "source": "We Work Remotely",
-  "id": "We Work Remotely:https://weworkremotely.com/remote-jobs/coinbase-compliance-investigations-associate",
-  "title": "Compliance Investigations Associate",
-  "company": "Coinbase",
-  "url": "https://weworkremotely.com/remote-jobs/coinbase-compliance-investigations-associate?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-  "location": "Anywhere in the World",
-  "tags": [
-   "Full-Stack Programming"
-  ],
-  "date": "2026-11-23T06:02:20+00:00",
-  "level_hint": "",
-  "loc_status": "ok",
-  "salary": "",
-  "level": "Sin nivel indicado",
-  "skills": [
-   "ciberseguridad",
-   "datos_bd",
-   "soporte_redes",
-   "general_sistemas"
-  ],
-  "score": 12,
-  "reasons": [
-   "abierto a Perú/LATAM/mundo"
-  ]
- },
- {
-  "source": "We Work Remotely",
-  "id": "We Work Remotely:https://weworkremotely.com/remote-jobs/launchdarkly-security-analyst-governance-risk-and-compliance",
-  "title": "Security Analyst - Governance, Risk, and Compliance",
-  "company": "LaunchDarkly",
-  "url": "https://weworkremotely.com/remote-jobs/launchdarkly-security-analyst-governance-risk-and-compliance?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-  "location": "Anywhere in the World",
-  "tags": [
-   "DevOps and Sysadmin"
-  ],
-  "date": "2026-11-23T06:01:38+00:00",
-  "level_hint": "",
-  "loc_status": "ok",
-  "salary": "",
-  "level": "Sin nivel indicado",
-  "skills": [
-   "ciberseguridad",
-   "datos_bd",
-   "soporte_redes",
-   "general_sistemas"
-  ],
-  "score": 12,
-  "reasons": [
-   "abierto a Perú/LATAM/mundo"
-  ]
- },
- {
-  "source": "We Work Remotely",
-  "id": "We Work Remotely:https://weworkremotely.com/remote-jobs/coinbase-compliance-international-investigations-associate",
-  "title": "Compliance, International Investigations Associate",
-  "company": "Coinbase",
-  "url": "https://weworkremotely.com/remote-jobs/coinbase-compliance-international-investigations-associate?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-  "location": "Anywhere in the World",
-  "tags": [
-   "Full-Stack Programming"
-  ],
-  "date": "2026-11-22T18:31:11+00:00",
-  "level_hint": "",
-  "loc_status": "ok",
-  "salary": "",
-  "level": "Sin nivel indicado",
-  "skills": [
-   "ciberseguridad",
-   "datos_bd",
-   "soporte_redes",
-   "general_sistemas"
-  ],
-  "score": 12,
-  "reasons": [
-   "abierto a Perú/LATAM/mundo"
-  ]
- },
- {
-  "source": "Jobicy",
-  "id": "Jobicy:168891",
-  "title": "Software Engineer - AI Tooling Infrastructure",
-  "company": "Supabase",
-  "url": "https://jobicy.com/jobs/168891-software-engineer-ai-tooling-infrastructure",
-  "location": "Anywhere",
-  "tags": [
-   "DevOps & Infrastructure"
-  ],
-  "date": "2026-12-14T08:26:54+00:00",
-  "level_hint": "Any",
-  "loc_status": "ok",
-  "salary": "",
-  "level": "Sin nivel indicado",
-  "skills": [
-   "general_sistemas",
-   "soporte_redes",
-   "datos_bd",
-   "web",
-   "java_csharp",
-   "ciberseguridad"
-  ],
-  "score": 10,
-  "reasons": [
-   "abierto a Perú/LATAM/mundo",
-   "reciente"
-  ]
- },
- {
-  "source": "We Work Remotely",
-  "id": "We Work Remotely:https://weworkremotely.com/remote-jobs/dragos-associate-ot-security-analyst-aus",
-  "title": "Associate OT Security Analyst (AUS)",
-  "company": "Dragos",
-  "url": "https://weworkremotely.com/remote-jobs/dragos-associate-ot-security-analyst-aus?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-  "location": "Oceania Only",
-  "tags": [
-   "Full-Stack Programming"
-  ],
-  "date": "2026-12-14T00:20:08+00:00",
-  "level_hint": "",
-  "loc_status": "unknown",
-  "salary": "",
-  "level": "Sin nivel indicado",
-  "skills": [
-   "ciberseguridad",
-   "python",
-   "automatizacion",
-   "soporte_redes"
-  ],
-  "score": 10,
-  "reasons": [
-   "reciente"
-  ]
- },
- {
-  "source": "Jobicy",
-  "id": "Jobicy:168883",
-  "title": "Software Engineer - Turso",
-  "company": "Supabase",
-  "url": "https://jobicy.com/jobs/168883-software-engineer-turso",
-  "location": "Anywhere",
-  "tags": [
-   "Software Engineering"
-  ],
-  "date": "2026-12-14T08:26:00+00:00",
-  "level_hint": "Any",
-  "loc_status": "ok",
-  "salary": "",
-  "level": "Sin nivel indicado",
-  "skills": [
-   "general_sistemas",
-   "java_csharp",
-   "datos_bd",
-   "soporte_redes",
-   "qa"
-  ],
-  "score": 9,
-  "reasons": [
-   "abierto a Perú/LATAM/mundo",
-   "reciente"
-  ]
- },
- {
-  "source": "Jobicy",
-  "id": "Jobicy:161936",
-  "title": "AI Scientist (LATAM)",
-  "company": "TRM Labs",
-  "url": "https://jobicy.com/jobs/161936-ai-scientist-latam",
-  "location": "LATAM",
-  "tags": [
-   "Data Science & Analytics"
-  ],
-  "date": "2026-12-14T03:22:29+00:00",
-  "level_hint": "Any",
-  "loc_status": "ok",
-  "salary": "",
-  "level": "Sin nivel indicado",
-  "skills": [
-   "datos_bd",
-   "python",
-   "soporte_redes",
-   "ciberseguridad",
-   "general_sistemas"
-  ],
-  "score": 9,
-  "reasons": [
-   "abierto a Perú/LATAM/mundo",
-   "reciente"
-  ]
- },
- {
-  "source": "We Work Remotely",
-  "id": "We Work Remotely:https://weworkremotely.com/remote-jobs/upstart-software-engineer-developer-platform",
-  "title": "Software Engineer, Developer Platform",
-  "company": "Upstart",
-  "url": "https://weworkremotely.com/remote-jobs/upstart-software-engineer-developer-platform?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-  "location": "Anywhere in the World",
-  "tags": [
-   "DevOps and Sysadmin"
-  ],
-  "date": "2026-12-13T18:34:53+00:00",
-  "level_hint": "",
-  "loc_status": "ok",
-  "salary": "",
-  "level": "Sin nivel indicado",
-  "skills": [
-   "general_sistemas",
-   "automatizacion",
-   "datos_bd",
-   "soporte_redes",
-   "ciberseguridad",
-   "qa"
-  ],
-  "score": 9,
-  "reasons": [
-   "abierto a Perú/LATAM/mundo",
-   "reciente"
-  ]
- },
- {
-  "source": "We Work Remotely",
-  "id": "We Work Remotely:https://weworkremotely.com/remote-jobs/upstart-software-engineer-delivery",
-  "title": "Software Engineer, Delivery",
-  "company": "Upstart",
-  "url": "https://weworkremotely.com/remote-jobs/upstart-software-engineer-delivery?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-  "location": "Anywhere in the World",
-  "tags": [
-   "DevOps and Sysadmin"
-  ],
-  "date": "2026-12-13T18:34:43+00:00",
-  "level_hint": "",
-  "loc_status": "ok",
-  "salary": "",
-  "level": "Sin nivel indicado",
-  "skills": [
-   "general_sistemas",
-   "automatizacion",
-   "datos_bd",
-   "soporte_redes",
-   "ciberseguridad",
-   "qa"
-  ],
-  "score": 9,
-  "reasons": [
-   "abierto a Perú/LATAM/mundo",
-   "reciente"
-  ]
- },
- {
-  "source": "Jobicy",
-  "id": "Jobicy:161693",
-  "title": "FinOps Data Engineer",
-  "company": "Supabase",
-  "url": "https://jobicy.com/jobs/161693-finops-data-engineer",
-  "location": "Anywhere",
-  "tags": [
-   "Data Science & Analytics"
-  ],
-  "date": "2026-12-13T03:32:35+00:00",
-  "level_hint": "Any",
-  "loc_status": "ok",
-  "salary": "",
-  "level": "Sin nivel indicado",
-  "skills": [
-   "general_sistemas",
-   "datos_bd",
-   "python",
-   "automatizacion",
-   "soporte_redes",
-   "qa"
-  ],
-  "score": 9,
-  "reasons": [
-   "abierto a Perú/LATAM/mundo",
-   "reciente"
-  ]
- },
- {
-  "source": "We Work Remotely",
-  "id": "We Work Remotely:https://weworkremotely.com/remote-jobs/twilio-machine-learning-engineer-l3-1",
-  "title": "Machine Learning Engineer L3",
-  "company": "Twilio",
-  "url": "https://weworkremotely.com/remote-jobs/twilio-machine-learning-engineer-l3-1?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-  "location": "Anywhere in the World",
-  "tags": [
-   "Full-Stack Programming"
-  ],
-  "date": "2026-12-12T18:33:01+00:00",
-  "level_hint": "",
-  "loc_status": "ok",
-  "salary": "",
-  "level": "Sin nivel indicado",
-  "skills": [
-   "general_sistemas",
-   "datos_bd",
-   "python",
-   "java_csharp",
-   "soporte_redes",
-   "ciberseguridad",
-   "qa"
-  ],
-  "score": 9,
-  "reasons": [
-   "abierto a Perú/LATAM/mundo",
-   "reciente"
-  ]
- },
- {
-  "source": "Computrabajo",
-  "id": "Computrabajo:B0236B400AD17B5B61373E686DCF3405",
-  "title": "Ingeniero SRE Junior",
-  "company": "KasNet",
-  "url": "https://pe.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-ingeniero-sre-junior-en-santiago-de-surco-B0236B400AD17B5B61373E686DCF3405",
-  "location": "Santiago De Surco, Lima, Remoto",
+  "source": "Bumeran",
+  "id": "Bumeran:1118700126",
+  "title": "Practicante Profesional de Soporte Técnico",
+  "company": "Talma Servicios Aeroportuarios",
+  "url": "https://www.bumeran.com.pe/empleos/practicante-profesional-de-soporte-tecnico-1118700126.html",
+  "location": "Callao, Lima, Híbrido",
   "tags": [],
-  "date": "2026-12-11T15:38:28.566004+00:00",
+  "date": "2026-12-15T11:43:34-05:00",
   "level_hint": "",
   "loc_status": "ok",
   "salary": "",
-  "level": "Junior",
+  "level": "Prácticas",
+  "years": null,
   "skills": [
+   "soporte_redes",
+   "datos_bd",
+   "ciberseguridad",
    "general_sistemas"
   ],
-  "score": 17,
+  "score": 22,
   "reasons": [
-   "junior/entry",
+   "prácticas/intern",
    "abierto a Perú/LATAM/mundo",
    "reciente"
   ]
  },
  {
   "source": "Computrabajo",
-  "id": "Computrabajo:6728DE468F37866A61373E686DCF3405",
-  "title": "Analista junior de soporte técnico y atención al cliente",
-  "company": "DOOUS",
-  "url": "https://pe.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-analista-junior-de-soporte-tecnico-y-atencion-al-cliente-en-la-victoria-6728DE468F37866A61373E686DCF3405",
-  "location": "La Victoria, Lima, Remoto",
-  "tags": [],
-  "date": null,
-  "level_hint": "",
-  "loc_status": "ok",
-  "salary": "",
-  "level": "Junior",
-  "skills": [
-   "soporte_redes"
-  ],
-  "score": 17,
-  "reasons": [
-   "junior/entry",
-   "abierto a Perú/LATAM/mundo"
-  ]
- },
- {
-  "source": "Computrabajo",
-  "id": "Computrabajo:5F0F69FC2D5DA66161373E686DCF3405",
-  "title": "Analista de Datos Junior",
-  "company": "ACADEMIA AULA 20",
-  "url": "https://pe.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-analista-de-datos-junior-en-lima-5F0F69FC2D5DA66161373E686DCF3405",
-  "location": "Lima, Lima",
-  "tags": [],
-  "date": "2026-12-13T15:38:28.566004+00:00",
-  "level_hint": "",
-  "loc_status": "ok",
-  "salary": "",
-  "level": "Junior",
-  "skills": [
-   "datos_bd"
-  ],
-  "score": 14,
-  "reasons": [
-   "junior/entry",
-   "abierto a Perú/LATAM/mundo",
-   "reciente"
-  ]
- },
- {
-  "source": "Computrabajo",
-  "id": "Computrabajo:DAC85533A12E1A7761373E686DCF3405",
-  "title": "Analista junior QA",
-  "company": "Grupo Educa_d",
-  "url": "https://pe.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-analista-junior-qa-en-santiago-de-surco-DAC85533A12E1A7761373E686DCF3405",
+  "id": "Computrabajo:A4DE06CDF3D991AA61373E686DCF3405",
+  "title": "Practicante de Ciberseguridad",
+  "company": "NSC Company",
+  "url": "https://pe.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-practicante-de-ciberseguridad-contrado-de-practicas-en-santiago-de-surco-A4DE06CDF3D991AA61373E686DCF3405",
   "location": "Santiago De Surco, Lima",
   "tags": [],
-  "date": "2026-12-12T15:38:28.566004+00:00",
+  "date": "2026-12-15T05:55:02.837187+00:00",
   "level_hint": "",
   "loc_status": "ok",
-  "salary": "S/. 4.500,00 (Mensual) Presencial y remoto",
-  "level": "Junior",
+  "salary": "S/. 1.230,00 (Mensual) Remoto",
+  "level": "Prácticas",
+  "years": null,
   "skills": [
-   "qa"
+   "ciberseguridad"
   ],
-  "score": 14,
+  "score": 21,
   "reasons": [
-   "junior/entry",
+   "prácticas/intern",
    "abierto a Perú/LATAM/mundo",
    "reciente"
   ]
  },
  {
   "source": "Computrabajo",
-  "id": "Computrabajo:AC2F33001D9E743161373E686DCF3405",
-  "title": "Analista de Sistemas Jr.",
-  "company": "Certimin S.A.",
-  "url": "https://pe.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-analista-de-sistemas-jr-en-san-juan-de-miraflores-AC2F33001D9E743161373E686DCF3405",
-  "location": "San Juan De Miraflores, Lima",
+  "id": "Computrabajo:63D42B0D99AEDF4D61373E686DCF3405",
+  "title": "Practicante de Automatización y Sistemas",
+  "company": "M & H Group",
+  "url": "https://pe.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-practicante-de-automatizacion-y-sistemas-en-santiago-de-surco-63D42B0D99AEDF4D61373E686DCF3405",
+  "location": "Santiago De Surco, Lima",
   "tags": [],
-  "date": "2026-12-10T15:38:28.566004+00:00",
+  "date": "2026-12-16T05:55:02.837187+00:00",
   "level_hint": "",
   "loc_status": "ok",
-  "salary": "",
-  "level": "Junior",
+  "salary": "S/. 1.300,00 (Mensual)",
+  "level": "Prácticas",
+  "years": null,
   "skills": [
-   "general_sistemas"
+   "general_sistemas",
+   "automatizacion"
   ],
-  "score": 14,
+  "score": 20,
   "reasons": [
-   "junior/entry",
+   "prácticas/intern",
    "abierto a Perú/LATAM/mundo",
    "reciente"
   ]
  },
  {
   "source": "Computrabajo",
-  "id": "Computrabajo:456F7D7117561BAB61373E686DCF3405",
-  "title": "Analista Junior de Sistemas / Ingreso Inmediato",
-  "company": "Importante empresa del sector",
-  "url": "https://pe.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-analista-junior-de-sistemas-ingreso-inmediato-la-victoria-san-luis-san-borja-en-la-victoria-456F7D7117561BAB61373E686DCF3405",
-  "location": "La Victoria, Lima",
+  "id": "Computrabajo:5CB06311F3CD39E161373E686DCF3405",
+  "title": "Practicante de QA y Automatización de Procesos",
+  "company": "M & H Group",
+  "url": "https://pe.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-practicante-de-qa-y-automatizacion-de-procesos-en-santiago-de-surco-5CB06311F3CD39E161373E686DCF3405",
+  "location": "Santiago De Surco, Lima",
   "tags": [],
-  "date": "2026-12-10T15:38:28.566004+00:00",
+  "date": "2026-12-16T05:55:02.837187+00:00",
   "level_hint": "",
   "loc_status": "ok",
   "salary": "",
-  "level": "Junior",
+  "level": "Prácticas",
+  "years": null,
   "skills": [
-   "general_sistemas"
+   "qa",
+   "automatizacion"
   ],
-  "score": 14,
+  "score": 20,
   "reasons": [
-   "junior/entry",
+   "prácticas/intern",
    "abierto a Perú/LATAM/mundo",
    "reciente"
   ]
  },
  {
-  "source": "Computrabajo",
-  "id": "Computrabajo:FA199D023BB3D0AC61373E686DCF3405",
-  "title": "Soporte de Service Desk N2 Jr. / Presencial / La Victoria",
-  "company": "Canvia",
-  "url": "https://pe.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-soporte-de-service-desk-n2-jr-presencial-la-victoria-en-lima-FA199D023BB3D0AC61373E686DCF3405",
-  "location": "Lima, Lima",
+  "source": "Bumeran",
+  "id": "Bumeran:1118699697",
+  "title": "Practicante preprofesional de Ing. de Telecomunicaciones y/o Ing. de Sistemas",
+  "company": "America Movil Peru SAC",
+  "url": "https://www.bumeran.com.pe/empleos/practicante-preprofesional-de-ing-de-telecomunicaciones-y-o-ing-de-sistemas-1118699697.html",
+  "location": "La Victoria, Lima, Presencial",
   "tags": [],
-  "date": "2026-12-08T15:38:28.566004+00:00",
+  "date": "2026-12-15T08:34:37-05:00",
   "level_hint": "",
   "loc_status": "ok",
   "salary": "",
-  "level": "Junior",
+  "level": "Prácticas",
+  "years": null,
   "skills": [
+   "general_sistemas",
+   "python",
+   "automatizacion",
+   "web",
+   "datos_bd",
    "soporte_redes"
   ],
-  "score": 14,
+  "score": 19,
   "reasons": [
-   "junior/entry",
-   "abierto a Perú/LATAM/mundo"
-  ]
- },
- {
-  "source": "Computrabajo",
-  "id": "Computrabajo:75DA6ECBE7D9BEF761373E686DCF3405",
-  "title": "Operador de soporte técnico onsite Junior / Santa Anita",
-  "company": "Bluepartner",
-  "url": "https://pe.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-operador-de-soporte-tecnico-onsite-junior-santa-anita-en-santa-anita-75DA6ECBE7D9BEF761373E686DCF3405",
-  "location": "Santa Anita, Lima",
-  "tags": [],
-  "date": "2026-12-08T15:38:28.566004+00:00",
-  "level_hint": "",
-  "loc_status": "ok",
-  "salary": "S/. 1.500,00 (Mensual)",
-  "level": "Junior",
-  "skills": [
-   "soporte_redes"
-  ],
-  "score": 14,
-  "reasons": [
-   "junior/entry",
-   "abierto a Perú/LATAM/mundo"
-  ]
- },
- {
-  "source": "Computrabajo",
-  "id": "Computrabajo:C1520579C35499FC61373E686DCF3405",
-  "title": "Ingeniero de Redes",
-  "company": "ALCARED",
-  "url": "https://pe.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-ingeniero-de-redes-junior-monitoreo-y-analisis-de-trafico-en-san-isidro-C1520579C35499FC61373E686DCF3405",
-  "location": "San Isidro, Lima",
-  "tags": [],
-  "date": "2026-12-14T15:38:28.566004+00:00",
-  "level_hint": "",
-  "loc_status": "ok",
-  "salary": "",
-  "level": "Sin nivel indicado",
-  "skills": [
-   "soporte_redes"
-  ],
-  "score": 8,
-  "reasons": [
-   "abierto a Perú/LATAM/mundo",
-   "reciente"
-  ]
- },
- {
-  "source": "Indeed",
-  "id": "Indeed:Técnico en Computación e Informática|Pcs tegnology",
-  "title": "Técnico en Computación e Informática",
-  "company": "Pcs tegnology",
-  "url": "https://cts.indeed.com/v3/H4sIAAAAAAAA_42RW4ujQBBG_4uwPo0TtdVoQBY3HUI2WUlWnWTmJfRtjbamTac1l2H--3ZgmYd9GigoOIeiqPrejd6YGAeluvNkNOrYc3WkjNFnItqRJCPS8O81jynFEcCARpEzBo5DzT9StHEtcOWivW4tUuRgSYaIqgakKnG02Nlaz_asRVVjKh47PGpP9TioOiBBaDsmxnGTR8xm1Avt_VB2cEUT5YrBhYWvEs5f-ha9Jj10-SU592mA2KmYqk0lG3mZ32x2kt4tvciUgVngIhi-9eeQZ3tV7O7NcrbBW7B_k2GOsOy8Yv4Kzle4uBRs_ZvRdAHBluyqQNTTLZourZXodzhxsxe4DHLvBBZRkfv03rcZU_y0tUoUkul1vJGz-eYbgLrMKyc4zsSPazD-5WI3gqmbrVedDfGd0yldr01Zd5-HBwNoEWpDOzSejNaYvBuIENEf1YLq9zv2GPh-6DngoVFZ_hT4nwBeFAHHd1wtSFMRnh-k6MuDlkr27JPeOqbRULGLjkPTR0AafDUiPaH4Y-F_MRkfH38BmFgfCyICAAA/cplt5BG2SdKSKxG1DUreOJ5iZC9deix_fW7KecnG9V4",
-  "location": "Lima, Lima",
-  "tags": [],
-  "date": "2026-12-13T04:29:22+00:00",
-  "level_hint": "",
-  "loc_status": "ok",
-  "salary": "Desde S/.930 por mes",
-  "level": "Sin nivel indicado",
-  "skills": [
-   "general_sistemas"
-  ],
-  "score": 7,
-  "reasons": [
+   "prácticas/intern",
    "abierto a Perú/LATAM/mundo",
    "reciente"
   ]
  },
  {
   "source": "Computrabajo",
-  "id": "Computrabajo:F82D7648D7B6C39361373E686DCF3405",
-  "title": "Auxiliar de TI",
-  "company": "SEGU ADUANA LOGISTICS",
-  "url": "https://pe.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-auxiliar-de-ti-magdalena-del-mar-en-magdalena-del-mar-F82D7648D7B6C39361373E686DCF3405",
-  "location": "Magdalena Del Mar, Lima",
+  "id": "Computrabajo:07189AA1404EE4F561373E686DCF3405",
+  "title": "practicante de ingeniería en sistemas computacionales",
+  "company": "POS RETAIL SOCIEDAD ANONIMA CERRADA - POS RETAIL S.A.C.",
+  "url": "https://pe.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-practicante-de-ingenieria-en-sistemas-computacionales-en-miraflores-07189AA1404EE4F561373E686DCF3405",
+  "location": "Miraflores, Lima",
   "tags": [],
-  "date": "2026-12-11T15:38:28.566004+00:00",
+  "date": "2026-12-15T05:55:02.837187+00:00",
   "level_hint": "",
   "loc_status": "ok",
-  "salary": "",
-  "level": "Sin nivel indicado",
+  "salary": "S/. 1.250,00 (Mensual)",
+  "level": "Prácticas",
+  "years": null,
   "skills": [
    "general_sistemas"
   ],
-  "score": 7,
+  "score": 17,
   "reasons": [
+   "prácticas/intern",
    "abierto a Perú/LATAM/mundo",
    "reciente"
   ]
