@@ -1,26 +1,51 @@
 [
  {
+  "source": "Remote OK",
+  "id": "Remote OK:1139043",
+  "title": "Data Ctr Operations Support",
+  "company": "Unisys",
+  "url": "https://remoteOK.com/remote-jobs/remote-data-ctr-operations-support-unisys-1139043",
+  "location": "Latin America",
+  "tags": [
+   "customer support"
+  ],
+  "date": "2026-12-16T08:40:07+00:00",
+  "level_hint": "",
+  "loc_status": "ok",
+  "salary": "",
+  "level": "Sin nivel indicado",
+  "years": null,
+  "skills": [
+   "soporte_redes",
+   "datos_bd",
+   "general_sistemas"
+  ],
+  "score": 10,
+  "reasons": [
+   "abierto a Perú/LATAM/mundo",
+   "reciente"
+  ]
+ },
+ {
   "source": "Bumeran",
-  "id": "Bumeran:1118701423",
-  "title": "Practicante Profesional de Security",
-  "company": "CORPORACIÓN PRIMAX S.A.",
-  "url": "https://www.bumeran.com.pe/empleos/practicante-profesional-de-security-1118701423.html",
-  "location": "Santiago de Surco, Lima, Híbrido",
+  "id": "Bumeran:1118703075",
+  "title": "Practicante Profesional de Soporte Administrativo - Recruiting",
+  "company": "Bluetab Solutions",
+  "url": "https://www.bumeran.com.pe/empleos/practicante-profesional-de-soporte-administrativo-recruiting-1118703075.html",
+  "location": "San Isidro, Lima, Híbrido",
   "tags": [],
-  "date": "2026-12-16T10:25:07-05:00",
+  "date": "2026-12-17T11:58:36-05:00",
   "level_hint": "",
   "loc_status": "ok",
   "salary": "",
   "level": "Prácticas",
   "years": null,
   "skills": [
-   "ciberseguridad",
-   "automatizacion",
-   "datos_bd",
    "soporte_redes",
+   "datos_bd",
    "general_sistemas"
   ],
-  "score": 25,
+  "score": 22,
   "reasons": [
    "prácticas/intern",
    "abierto a Perú/LATAM/mundo",
@@ -28,38 +53,14 @@
   ]
  },
  {
-  "source": "Computrabajo",
-  "id": "Computrabajo:1894C5909E5C1D4D61373E686DCF3405",
-  "title": "Practicante Profesional Oficialía de Cumplimiento",
-  "company": "Coopac Kori",
-  "url": "https://pe.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-practicante-profesional-oficialia-de-cumplimiento-en-san-borja-1894C5909E5C1D4D61373E686DCF3405",
-  "location": "San Borja, Lima",
+  "source": "Bumeran",
+  "id": "Bumeran:1118703008",
+  "title": "Practicante de Procesos y Automatización",
+  "company": "Consultora FM",
+  "url": "https://www.bumeran.com.pe/empleos/practicante-de-procesos-y-automatizacion-1118703008.html",
+  "location": "Lima, Lima, Presencial",
   "tags": [],
-  "date": "2026-12-16T21:00:31.237098+00:00",
-  "level_hint": "",
-  "loc_status": "ok",
-  "salary": "S/. 1.100,00 (Mensual)",
-  "level": "Prácticas",
-  "years": null,
-  "skills": [
-   "ciberseguridad"
-  ],
-  "score": 21,
-  "reasons": [
-   "prácticas/intern",
-   "abierto a Perú/LATAM/mundo",
-   "reciente"
-  ]
- },
- {
-  "source": "Computrabajo",
-  "id": "Computrabajo:6F3E93C5AD6A05A661373E686DCF3405",
-  "title": "Practicante Profesional de Business Intelligence y Automatización",
-  "company": "LE CORDON BLEU PERÚ",
-  "url": "https://pe.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-practicante-profesional-de-business-intelligence-y-automatizacion-en-lima-6F3E93C5AD6A05A661373E686DCF3405",
-  "location": "Lima, Lima, Presencial y remoto",
-  "tags": [],
-  "date": "2026-12-16T21:00:31.237098+00:00",
+  "date": "2026-12-17T11:32:59-05:00",
   "level_hint": "",
   "loc_status": "ok",
   "salary": "",
@@ -68,7 +69,31 @@
   "skills": [
    "automatizacion"
   ],
-  "score": 20,
+  "score": 18,
+  "reasons": [
+   "prácticas/intern",
+   "abierto a Perú/LATAM/mundo",
+   "reciente"
+  ]
+ },
+ {
+  "source": "Computrabajo",
+  "id": "Computrabajo:D90321CA40DD1A5F61373E686DCF3405",
+  "title": "Practicante de TI – Mesa de Servicios",
+  "company": "THINK NETWORKS PERU",
+  "url": "https://pe.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-practicante-de-ti-mesa-de-servicios-en-surco-D90321CA40DD1A5F61373E686DCF3405",
+  "location": "Surco, Lima",
+  "tags": [],
+  "date": "2026-12-17T17:54:26.646779+00:00",
+  "level_hint": "",
+  "loc_status": "ok",
+  "salary": "",
+  "level": "Prácticas",
+  "years": null,
+  "skills": [
+   "general_sistemas"
+  ],
+  "score": 17,
   "reasons": [
    "prácticas/intern",
    "abierto a Perú/LATAM/mundo",
