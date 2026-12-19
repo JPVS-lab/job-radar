@@ -1,66 +1,68 @@
 [
  {
-  "source": "Get on Board",
-  "id": "Get on Board:soporte-y-experiencia-del-alumno-nivel-1-un-dia-menos-remote",
-  "title": "Soporte y Experiencia del Alumno · Nivel 1",
-  "company": "Un día menos",
-  "url": "https://www.getonbrd.com/jobs/soporte-y-experiencia-del-alumno-nivel-1-un-dia-menos-remote",
-  "location": "Remote · fully_remote",
+  "source": "Jobicy",
+  "id": "Jobicy:153449",
+  "title": "Software Engineer - Auth",
+  "company": "Supabase",
+  "url": "https://jobicy.com/jobs/153449-software-engineer-auth",
+  "location": "Anywhere",
   "tags": [
-   "Customer Support"
+   "Software Engineering"
   ],
-  "date": "2026-12-10T14:16:28+00:00",
-  "level_hint": "junior",
+  "date": "2026-12-19T02:46:56+00:00",
+  "level_hint": "Any",
   "loc_status": "ok",
-  "salary": "USD 600–600/mes",
-  "level": "Junior",
-  "years": null,
-  "skills": [
-   "soporte_redes",
-   "general_sistemas"
-  ],
-  "score": 15,
-  "reasons": [
-   "junior/entry",
-   "abierto a Perú/LATAM/mundo"
-  ]
- },
- {
-  "source": "Arbeitnow",
-  "id": "Arbeitnow:werkstudent-user-support-15-bis-20-std-woche-deutschlandweit-im-home-office-berlin-232553",
-  "title": "Werkstudent User Support (m/w/d), 15 bis 20 Std./Woche, deutschlandweit im Home Office",
-  "company": "Hrmony GmbH",
-  "url": "https://www.arbeitnow.com/jobs/companies/hrmony-gmbh/werkstudent-user-support-15-bis-20-std-woche-deutschlandweit-im-home-office-berlin-232553",
-  "location": "Berlin",
-  "tags": [
-   "Remote",
-   "Customer Service"
-  ],
-  "date": "2026-12-18T15:01:00+00:00",
-  "level_hint": "",
-  "loc_status": "unknown",
   "salary": "",
   "level": "Sin nivel indicado",
-  "years": null,
+  "years": 2,
   "skills": [
-   "soporte_redes",
+   "general_sistemas",
+   "python",
+   "web",
    "java_csharp",
-   "general_sistemas"
+   "datos_bd",
+   "soporte_redes",
+   "ciberseguridad"
   ],
-  "score": 7,
+  "score": 9,
   "reasons": [
+   "abierto a Perú/LATAM/mundo",
    "reciente"
   ]
  },
  {
   "source": "Computrabajo",
-  "id": "Computrabajo:762E43909D16ADF161373E686DCF3405",
-  "title": "Practicante Preprofesional de IT / Soporte Técnico",
-  "company": "Adecco Perú S.A.",
-  "url": "https://pe.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-practicante-preprofesional-de-it-soporte-tecnico-en-santiago-de-surco-762E43909D16ADF161373E686DCF3405",
-  "location": "Santiago De Surco, Lima",
+  "id": "Computrabajo:5BBC6786034B057261373E686DCF3405",
+  "title": "Practicante Profesional de Soporte Técnico / In connect",
+  "company": "IN CONNECT SAC",
+  "url": "https://pe.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-practicante-profesional-de-soporte-tecnico-in-connect-socio-estrategico-de-claro-en-san-isidro-5BBC6786034B057261373E686DCF3405",
+  "location": "San Isidro, Lima",
   "tags": [],
-  "date": "2026-12-18T17:41:54.737845+00:00",
+  "date": "2026-12-19T16:59:40.884309+00:00",
+  "level_hint": "",
+  "loc_status": "ok",
+  "salary": "S/. 1.300,00 (Mensual)",
+  "level": "Prácticas",
+  "years": null,
+  "skills": [
+   "soporte_redes"
+  ],
+  "score": 18,
+  "reasons": [
+   "prácticas/intern",
+   "abierto a Perú/LATAM/mundo",
+   "reciente"
+  ]
+ },
+ {
+  "source": "Bumeran",
+  "id": "Bumeran:1118705006",
+  "title": "Practicante de Sistemas - Villa El Salvador",
+  "company": "Triton Trading S.A",
+  "url": "https://www.bumeran.com.pe/empleos/practicante-de-sistemas-villa-el-salvador-1118705006.html",
+  "location": "Villa El Salvador, Lima, Presencial",
+  "tags": [],
+  "date": "2026-12-18T16:42:20-05:00",
   "level_hint": "",
   "loc_status": "ok",
   "salary": "",
@@ -70,105 +72,7 @@
    "general_sistemas",
    "soporte_redes"
   ],
-  "score": 20,
-  "reasons": [
-   "prácticas/intern",
-   "abierto a Perú/LATAM/mundo",
-   "reciente"
-  ]
- },
- {
-  "source": "Bumeran",
-  "id": "Bumeran:1118703582",
-  "title": "Practicante Preprofesional de IT / Soporte Técnico",
-  "company": "ADECCO PERU S.A.",
-  "url": "https://www.bumeran.com.pe/empleos/practicante-preprofesional-de-it-soporte-tecnico-1118703582.html",
-  "location": "Santiago de Surco, Lima, Presencial",
-  "tags": [],
-  "date": "2026-12-17T16:14:03-05:00",
-  "level_hint": "",
-  "loc_status": "ok",
-  "salary": "",
-  "level": "Prácticas",
-  "years": null,
-  "skills": [
-   "general_sistemas",
-   "soporte_redes",
-   "datos_bd"
-  ],
-  "score": 20,
-  "reasons": [
-   "prácticas/intern",
-   "abierto a Perú/LATAM/mundo",
-   "reciente"
-  ]
- },
- {
-  "source": "Computrabajo",
-  "id": "Computrabajo:76A26F311CA4DF6961373E686DCF3405",
-  "title": "¡¡Urgente!! Egresados para Practicante de Desarrollo de Sistemas",
-  "company": "ALLIN GROUP JAVIER PRADO SA.",
-  "url": "https://pe.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-urgente-egresados-para-practicante-de-desarrollo-de-sistemas-camacho-la-molina-en-lima-76A26F311CA4DF6961373E686DCF3405",
-  "location": "Lima, Lima",
-  "tags": [],
-  "date": "2026-12-18T17:41:54.737845+00:00",
-  "level_hint": "",
-  "loc_status": "ok",
-  "salary": "",
-  "level": "Prácticas",
-  "years": null,
-  "skills": [
-   "general_sistemas"
-  ],
-  "score": 17,
-  "reasons": [
-   "prácticas/intern",
-   "abierto a Perú/LATAM/mundo",
-   "reciente"
-  ]
- },
- {
-  "source": "Computrabajo",
-  "id": "Computrabajo:C6901032EEB800B261373E686DCF3405",
-  "title": "Practicante de Automatizaciones / IT (DHL Express)",
-  "company": "Compañía líder del sector Logística Internacional",
-  "url": "https://pe.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-practicante-de-automatizaciones-it-dhl-express-callao-en-callao-C6901032EEB800B261373E686DCF3405",
-  "location": "Callao, Callao",
-  "tags": [],
-  "date": "2026-12-18T17:41:54.737845+00:00",
-  "level_hint": "",
-  "loc_status": "ok",
-  "salary": "S/. 1.450,00 (Mensual)",
-  "level": "Prácticas",
-  "years": null,
-  "skills": [
-   "general_sistemas"
-  ],
-  "score": 17,
-  "reasons": [
-   "prácticas/intern",
-   "abierto a Perú/LATAM/mundo",
-   "reciente"
-  ]
- },
- {
-  "source": "Computrabajo",
-  "id": "Computrabajo:D85377A000671DE961373E686DCF3405",
-  "title": "Practicante profesional de TI (Santiago de Surco)",
-  "company": "FASHION FITNESS PERU S.A.C.",
-  "url": "https://pe.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-practicante-profesional-de-ti-santiago-de-surco-en-santiago-de-surco-D85377A000671DE961373E686DCF3405",
-  "location": "Santiago De Surco, Lima",
-  "tags": [],
-  "date": "2026-12-18T17:41:54.737845+00:00",
-  "level_hint": "",
-  "loc_status": "ok",
-  "salary": "",
-  "level": "Prácticas",
-  "years": null,
-  "skills": [
-   "general_sistemas"
-  ],
-  "score": 17,
+  "score": 18,
   "reasons": [
    "prácticas/intern",
    "abierto a Perú/LATAM/mundo",
