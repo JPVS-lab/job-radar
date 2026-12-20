@@ -1,80 +1,35 @@
 [
  {
-  "source": "Jobicy",
-  "id": "Jobicy:153449",
-  "title": "Software Engineer - Auth",
-  "company": "Supabase",
-  "url": "https://jobicy.com/jobs/153449-software-engineer-auth",
-  "location": "Anywhere",
+  "source": "Himalayas",
+  "id": "Himalayas:https://himalayas.app/companies/banco-plata-s-a-institucion-de-banca-multiple/jobs/product-security-engineer-junior",
+  "title": "Product Security Engineer - Junior+",
+  "company": "Banco Plata, S.A., Institución de Banca Múltiple",
+  "url": "https://himalayas.app/companies/banco-plata-s-a-institucion-de-banca-multiple/jobs/product-security-engineer-junior?utm_source=api",
+  "location": "Worldwide",
   "tags": [
-   "Software Engineering"
+   "Product-Security-Engineer",
+   "Application-Security-Engineer",
+   "Security-Engineer",
+   "Mobile-Security-Engineer"
   ],
-  "date": "2026-12-19T02:46:56+00:00",
-  "level_hint": "Any",
+  "date": "2026-12-19T19:39:25+00:00",
+  "level_hint": "Entry-level",
   "loc_status": "ok",
   "salary": "",
-  "level": "Sin nivel indicado",
-  "years": 2,
+  "level": "Junior",
+  "years": 1,
   "skills": [
    "general_sistemas",
+   "ciberseguridad",
    "python",
-   "web",
-   "java_csharp",
+   "automatizacion",
    "datos_bd",
    "soporte_redes",
-   "ciberseguridad"
+   "qa"
   ],
-  "score": 9,
+  "score": 20,
   "reasons": [
-   "abierto a Perú/LATAM/mundo",
-   "reciente"
-  ]
- },
- {
-  "source": "Computrabajo",
-  "id": "Computrabajo:5BBC6786034B057261373E686DCF3405",
-  "title": "Practicante Profesional de Soporte Técnico / In connect",
-  "company": "IN CONNECT SAC",
-  "url": "https://pe.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-practicante-profesional-de-soporte-tecnico-in-connect-socio-estrategico-de-claro-en-san-isidro-5BBC6786034B057261373E686DCF3405",
-  "location": "San Isidro, Lima",
-  "tags": [],
-  "date": "2026-12-19T16:59:40.884309+00:00",
-  "level_hint": "",
-  "loc_status": "ok",
-  "salary": "S/. 1.300,00 (Mensual)",
-  "level": "Prácticas",
-  "years": null,
-  "skills": [
-   "soporte_redes"
-  ],
-  "score": 18,
-  "reasons": [
-   "prácticas/intern",
-   "abierto a Perú/LATAM/mundo",
-   "reciente"
-  ]
- },
- {
-  "source": "Bumeran",
-  "id": "Bumeran:1118705006",
-  "title": "Practicante de Sistemas - Villa El Salvador",
-  "company": "Triton Trading S.A",
-  "url": "https://www.bumeran.com.pe/empleos/practicante-de-sistemas-villa-el-salvador-1118705006.html",
-  "location": "Villa El Salvador, Lima, Presencial",
-  "tags": [],
-  "date": "2026-12-18T16:42:20-05:00",
-  "level_hint": "",
-  "loc_status": "ok",
-  "salary": "",
-  "level": "Prácticas",
-  "years": null,
-  "skills": [
-   "general_sistemas",
-   "soporte_redes"
-  ],
-  "score": 18,
-  "reasons": [
-   "prácticas/intern",
+   "junior/entry",
    "abierto a Perú/LATAM/mundo",
    "reciente"
   ]
