@@ -1,35 +1,101 @@
 [
  {
-  "source": "Himalayas",
-  "id": "Himalayas:https://himalayas.app/companies/banco-plata-s-a-institucion-de-banca-multiple/jobs/product-security-engineer-junior",
-  "title": "Product Security Engineer - Junior+",
-  "company": "Banco Plata, S.A., Institución de Banca Múltiple",
-  "url": "https://himalayas.app/companies/banco-plata-s-a-institucion-de-banca-multiple/jobs/product-security-engineer-junior?utm_source=api",
-  "location": "Worldwide",
-  "tags": [
-   "Product-Security-Engineer",
-   "Application-Security-Engineer",
-   "Security-Engineer",
-   "Mobile-Security-Engineer"
-  ],
-  "date": "2026-12-19T19:39:25+00:00",
-  "level_hint": "Entry-level",
+  "source": "Bumeran",
+  "id": "Bumeran:1118706606",
+  "title": "Practicante de Cumplimiento",
+  "company": "APUCORP",
+  "url": "https://www.bumeran.com.pe/empleos/practicante-de-cumplimiento-1118706606.html",
+  "location": "San Isidro, Lima, Presencial",
+  "tags": [],
+  "date": "2026-12-21T13:36:51-05:00",
+  "level_hint": "",
   "loc_status": "ok",
   "salary": "",
-  "level": "Junior",
-  "years": 1,
+  "level": "Prácticas",
+  "years": null,
   "skills": [
-   "general_sistemas",
    "ciberseguridad",
-   "python",
    "automatizacion",
    "datos_bd",
-   "soporte_redes",
-   "qa"
+   "soporte_redes"
   ],
-  "score": 20,
+  "score": 23,
   "reasons": [
-   "junior/entry",
+   "prácticas/intern",
+   "abierto a Perú/LATAM/mundo",
+   "reciente"
+  ]
+ },
+ {
+  "source": "Bumeran",
+  "id": "Bumeran:1118706178",
+  "title": "Practicante Pre-profesional de TI",
+  "company": "SIFRAH",
+  "url": "https://www.bumeran.com.pe/empleos/practicante-pre-profesional-de-ti-1118706178.html",
+  "location": "Santiago de Surco, Lima, Presencial",
+  "tags": [],
+  "date": "2026-12-21T10:50:13-05:00",
+  "level_hint": "",
+  "loc_status": "ok",
+  "salary": "",
+  "level": "Prácticas",
+  "years": null,
+  "skills": [
+   "general_sistemas",
+   "datos_bd",
+   "soporte_redes"
+  ],
+  "score": 19,
+  "reasons": [
+   "prácticas/intern",
+   "abierto a Perú/LATAM/mundo",
+   "reciente"
+  ]
+ },
+ {
+  "source": "Computrabajo",
+  "id": "Computrabajo:761CCB90A3CA545E61373E686DCF3405",
+  "title": "Practicante Pre profesional de TI / últimos ciclos",
+  "company": "SIFRAH",
+  "url": "https://pe.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-practicante-pre-profesional-de-ti-ultimos-ciclos-en-santiago-de-surco-761CCB90A3CA545E61373E686DCF3405",
+  "location": "Santiago De Surco, Lima",
+  "tags": [],
+  "date": "2026-12-21T21:02:12.523648+00:00",
+  "level_hint": "",
+  "loc_status": "ok",
+  "salary": "",
+  "level": "Prácticas",
+  "years": null,
+  "skills": [
+   "general_sistemas"
+  ],
+  "score": 17,
+  "reasons": [
+   "prácticas/intern",
+   "abierto a Perú/LATAM/mundo",
+   "reciente"
+  ]
+ },
+ {
+  "source": "Computrabajo",
+  "id": "Computrabajo:2E84F8E8D8D3405B61373E686DCF3405",
+  "title": "Practicante Pre profesional de TI",
+  "company": "Loterias del Perú SAC",
+  "url": "https://pe.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-practicante-pre-profesional-de-ti-en-magdalena-del-mar-2E84F8E8D8D3405B61373E686DCF3405",
+  "location": "Magdalena Del Mar, Lima",
+  "tags": [],
+  "date": "2026-12-21T21:02:12.523648+00:00",
+  "level_hint": "",
+  "loc_status": "ok",
+  "salary": "",
+  "level": "Prácticas",
+  "years": null,
+  "skills": [
+   "general_sistemas"
+  ],
+  "score": 17,
+  "reasons": [
+   "prácticas/intern",
    "abierto a Perú/LATAM/mundo",
    "reciente"
   ]
