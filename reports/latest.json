@@ -1,49 +1,49 @@
 [
  {
-  "source": "Bumeran",
-  "id": "Bumeran:1118706606",
-  "title": "Practicante de Cumplimiento",
-  "company": "APUCORP",
-  "url": "https://www.bumeran.com.pe/empleos/practicante-de-cumplimiento-1118706606.html",
-  "location": "San Isidro, Lima, Presencial",
-  "tags": [],
-  "date": "2026-12-21T13:36:51-05:00",
-  "level_hint": "",
+  "source": "Jobicy",
+  "id": "Jobicy:146757",
+  "title": "Finnish Tech Linguistic Tester",
+  "company": "Welo Global",
+  "url": "https://jobicy.com/jobs/146757-finnish-tech-linguistic-tester",
+  "location": "Anywhere",
+  "tags": [
+   "QA & Testing"
+  ],
+  "date": "2026-12-22T02:36:42+00:00",
+  "level_hint": "Entry-Level, Junior",
   "loc_status": "ok",
   "salary": "",
-  "level": "Prácticas",
+  "level": "Junior",
   "years": null,
   "skills": [
-   "ciberseguridad",
-   "automatizacion",
+   "qa",
    "datos_bd",
-   "soporte_redes"
+   "soporte_redes",
+   "general_sistemas"
   ],
-  "score": 23,
+  "score": 16,
   "reasons": [
-   "prácticas/intern",
+   "junior/entry",
    "abierto a Perú/LATAM/mundo",
    "reciente"
   ]
  },
  {
-  "source": "Bumeran",
-  "id": "Bumeran:1118706178",
-  "title": "Practicante Pre-profesional de TI",
-  "company": "SIFRAH",
-  "url": "https://www.bumeran.com.pe/empleos/practicante-pre-profesional-de-ti-1118706178.html",
-  "location": "Santiago de Surco, Lima, Presencial",
+  "source": "Computrabajo",
+  "id": "Computrabajo:8A150125615C6D1261373E686DCF3405",
+  "title": "Practicante Pre Profesional de Estrategia, Innovación e Inteligencia Artificial",
+  "company": "ManpowerGroup",
+  "url": "https://pe.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-practicante-pre-profesional-de-estrategia-innovacion-e-inteligencia-artificial-en-la-molina-8A150125615C6D1261373E686DCF3405",
+  "location": "La Molina, Lima, Presencial y remoto",
   "tags": [],
-  "date": "2026-12-21T10:50:13-05:00",
+  "date": "2026-12-22T19:16:53.514503+00:00",
   "level_hint": "",
   "loc_status": "ok",
   "salary": "",
   "level": "Prácticas",
   "years": null,
   "skills": [
-   "general_sistemas",
-   "datos_bd",
-   "soporte_redes"
+   "datos_bd"
   ],
   "score": 19,
   "reasons": [
@@ -53,47 +53,26 @@
   ]
  },
  {
-  "source": "Computrabajo",
-  "id": "Computrabajo:761CCB90A3CA545E61373E686DCF3405",
-  "title": "Practicante Pre profesional de TI / últimos ciclos",
-  "company": "SIFRAH",
-  "url": "https://pe.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-practicante-pre-profesional-de-ti-ultimos-ciclos-en-santiago-de-surco-761CCB90A3CA545E61373E686DCF3405",
-  "location": "Santiago De Surco, Lima",
+  "source": "Bumeran",
+  "id": "Bumeran:1118706968",
+  "title": "Practicante Profesional de Sistemas",
+  "company": "Empresa confidencial",
+  "url": "https://www.bumeran.com.pe/empleos/practicante-profesional-de-sistemas-1118706968.html",
+  "location": "San Isidro, Lima, Presencial",
   "tags": [],
-  "date": "2026-12-21T21:02:12.523648+00:00",
+  "date": "2026-12-21T16:53:29-05:00",
   "level_hint": "",
   "loc_status": "ok",
   "salary": "",
   "level": "Prácticas",
   "years": null,
   "skills": [
-   "general_sistemas"
+   "general_sistemas",
+   "soporte_redes",
+   "ciberseguridad",
+   "qa"
   ],
-  "score": 17,
-  "reasons": [
-   "prácticas/intern",
-   "abierto a Perú/LATAM/mundo",
-   "reciente"
-  ]
- },
- {
-  "source": "Computrabajo",
-  "id": "Computrabajo:2E84F8E8D8D3405B61373E686DCF3405",
-  "title": "Practicante Pre profesional de TI",
-  "company": "Loterias del Perú SAC",
-  "url": "https://pe.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-practicante-pre-profesional-de-ti-en-magdalena-del-mar-2E84F8E8D8D3405B61373E686DCF3405",
-  "location": "Magdalena Del Mar, Lima",
-  "tags": [],
-  "date": "2026-12-21T21:02:12.523648+00:00",
-  "level_hint": "",
-  "loc_status": "ok",
-  "salary": "",
-  "level": "Prácticas",
-  "years": null,
-  "skills": [
-   "general_sistemas"
-  ],
-  "score": 17,
+  "score": 19,
   "reasons": [
    "prácticas/intern",
    "abierto a Perú/LATAM/mundo",
