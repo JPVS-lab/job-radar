@@ -1,51 +1,22 @@
 [
  {
-  "source": "Jobicy",
-  "id": "Jobicy:146757",
-  "title": "Finnish Tech Linguistic Tester",
-  "company": "Welo Global",
-  "url": "https://jobicy.com/jobs/146757-finnish-tech-linguistic-tester",
-  "location": "Anywhere",
-  "tags": [
-   "QA & Testing"
-  ],
-  "date": "2026-12-22T02:36:42+00:00",
-  "level_hint": "Entry-Level, Junior",
-  "loc_status": "ok",
-  "salary": "",
-  "level": "Junior",
-  "years": null,
-  "skills": [
-   "qa",
-   "datos_bd",
-   "soporte_redes",
-   "general_sistemas"
-  ],
-  "score": 16,
-  "reasons": [
-   "junior/entry",
-   "abierto a Perú/LATAM/mundo",
-   "reciente"
-  ]
- },
- {
   "source": "Computrabajo",
-  "id": "Computrabajo:8A150125615C6D1261373E686DCF3405",
-  "title": "Practicante Pre Profesional de Estrategia, Innovación e Inteligencia Artificial",
-  "company": "ManpowerGroup",
-  "url": "https://pe.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-practicante-pre-profesional-de-estrategia-innovacion-e-inteligencia-artificial-en-la-molina-8A150125615C6D1261373E686DCF3405",
-  "location": "La Molina, Lima, Presencial y remoto",
+  "id": "Computrabajo:67547C1D536D667361373E686DCF3405",
+  "title": "Practicante de Auditoría Interna",
+  "company": "Grupo Forte sac",
+  "url": "https://pe.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-practicante-de-auditoria-interna-santa-anita-en-ate-67547C1D536D667361373E686DCF3405",
+  "location": "Ate, Lima",
   "tags": [],
-  "date": "2026-12-22T19:16:53.514503+00:00",
+  "date": "2026-12-23T18:58:26.671473+00:00",
   "level_hint": "",
   "loc_status": "ok",
-  "salary": "",
+  "salary": "S/. 1.300,00 (Mensual)",
   "level": "Prácticas",
   "years": null,
   "skills": [
-   "datos_bd"
+   "ciberseguridad"
   ],
-  "score": 19,
+  "score": 21,
   "reasons": [
    "prácticas/intern",
    "abierto a Perú/LATAM/mundo",
@@ -53,26 +24,47 @@
   ]
  },
  {
-  "source": "Bumeran",
-  "id": "Bumeran:1118706968",
-  "title": "Practicante Profesional de Sistemas",
-  "company": "Empresa confidencial",
-  "url": "https://www.bumeran.com.pe/empleos/practicante-profesional-de-sistemas-1118706968.html",
-  "location": "San Isidro, Lima, Presencial",
+  "source": "Computrabajo",
+  "id": "Computrabajo:B366A2100E87529561373E686DCF3405",
+  "title": "Practicante Profesional de Operaciones TI – N1 / Cercado de Lima",
+  "company": "Canvia",
+  "url": "https://pe.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-practicante-profesional-de-operaciones-ti-n1-cercado-de-lima-en-lima-B366A2100E87529561373E686DCF3405",
+  "location": "Lima, Lima",
   "tags": [],
-  "date": "2026-12-21T16:53:29-05:00",
+  "date": "2026-12-23T18:58:26.671473+00:00",
+  "level_hint": "",
+  "loc_status": "ok",
+  "salary": "S/. 1.130,00 (Mensual)",
+  "level": "Prácticas",
+  "years": null,
+  "skills": [
+   "general_sistemas"
+  ],
+  "score": 17,
+  "reasons": [
+   "prácticas/intern",
+   "abierto a Perú/LATAM/mundo",
+   "reciente"
+  ]
+ },
+ {
+  "source": "Computrabajo",
+  "id": "Computrabajo:69D5A695ABF9D1CC61373E686DCF3405",
+  "title": "Practicante de TI e Innovación Tecnológica",
+  "company": "Grúas Etac Perú S.A.C.",
+  "url": "https://pe.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-practicante-de-ti-e-innovacion-tecnologica-en-villa-el-salvador-69D5A695ABF9D1CC61373E686DCF3405",
+  "location": "Villa El Salvador, Lima",
+  "tags": [],
+  "date": "2026-12-23T18:58:26.671473+00:00",
   "level_hint": "",
   "loc_status": "ok",
   "salary": "",
   "level": "Prácticas",
   "years": null,
   "skills": [
-   "general_sistemas",
-   "soporte_redes",
-   "ciberseguridad",
-   "qa"
+   "general_sistemas"
   ],
-  "score": 19,
+  "score": 17,
   "reasons": [
    "prácticas/intern",
    "abierto a Perú/LATAM/mundo",
