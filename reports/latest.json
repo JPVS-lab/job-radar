@@ -1,108 +1,13 @@
 [
  {
-  "source": "Arbeitnow",
-  "id": "Arbeitnow:remote-data-privacy-compliance-specialist-amsterdam-rotterdam-394144",
-  "title": "Data Privacy Compliance Specialist",
-  "company": "DeepHealth",
-  "url": "https://www.arbeitnow.nl/jobs/companies/deephealth/remote-data-privacy-compliance-specialist-amsterdam-rotterdam-394144",
-  "location": "Remote job",
-  "tags": [
-   "Quality",
-   "Regulatory",
-   "and Compliance",
-   "Remote"
-  ],
-  "date": "2026-12-23T21:31:53+00:00",
-  "level_hint": "",
-  "loc_status": "unknown",
-  "salary": "",
-  "level": "Sin nivel indicado",
-  "years": 2,
-  "skills": [
-   "ciberseguridad",
-   "datos_bd",
-   "soporte_redes",
-   "general_sistemas"
-  ],
-  "score": 10,
-  "reasons": [
-   "reciente"
-  ]
- },
- {
-  "source": "Remote OK",
-  "id": "Remote OK:1139465",
-  "title": "Information Technology Services Support Specialist",
-  "company": "PetVet Care Centers",
-  "url": "https://remoteOK.com/remote-jobs/remote-information-technology-services-support-specialist-petvet-care-centers-1139465",
-  "location": "Memphis",
-  "tags": [
-   "hr",
-   "sys admin",
-   "infosec",
-   "education",
-   "technical",
-   "customer support",
-   "dev",
-   "microsoft",
-   "exec",
-   "content writing",
-   "ops",
-   "digital nomad"
-  ],
-  "date": "2026-12-23T16:00:15+00:00",
-  "level_hint": "",
-  "loc_status": "unknown",
-  "salary": "USD 26–32/año",
-  "level": "Sin nivel indicado",
-  "years": null,
-  "skills": [
-   "soporte_redes",
-   "datos_bd",
-   "ciberseguridad",
-   "general_sistemas"
-  ],
-  "score": 7,
-  "reasons": [
-   "reciente"
-  ]
- },
- {
-  "source": "Bumeran",
-  "id": "Bumeran:1118708410",
-  "title": "PRACTICANTE PROFESIONAL - SUBGERENCIA DE SEGURIDAD DE LA INFORMACIÓN",
-  "company": "Caja de Pensiones Militar Policial",
-  "url": "https://www.bumeran.com.pe/empleos/practicante-profesional-subgerencia-de-seguridad-de-la-informacion-1118708410.html",
-  "location": "San Isidro, Lima, Presencial",
+  "source": "Computrabajo",
+  "id": "Computrabajo:4748B040CF5DA85D61373E686DCF3405",
+  "title": "Practicante Preprofesional de Automatización y Procesos (IA)",
+  "company": "Canvia",
+  "url": "https://pe.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-practicante-preprofesional-de-automatizacion-y-procesos-ia-en-lima-4748B040CF5DA85D61373E686DCF3405",
+  "location": "Lima, Lima, Presencial y remoto",
   "tags": [],
-  "date": "2026-12-22T16:00:05-05:00",
-  "level_hint": "",
-  "loc_status": "ok",
-  "salary": "",
-  "level": "Prácticas",
-  "years": null,
-  "skills": [
-   "ciberseguridad",
-   "automatizacion",
-   "datos_bd",
-   "general_sistemas"
-  ],
-  "score": 23,
-  "reasons": [
-   "prácticas/intern",
-   "abierto a Perú/LATAM/mundo",
-   "reciente"
-  ]
- },
- {
-  "source": "Bumeran",
-  "id": "Bumeran:1118709511",
-  "title": "Practicante de Data Science de Riesgo de Crédito - Sede Arequipa",
-  "company": "Caja Arequipa",
-  "url": "https://www.bumeran.com.pe/empleos/practicante-de-data-science-de-riesgo-de-credito-sede-arequipa-1118709511.html",
-  "location": "Lima, Lima, Presencial",
-  "tags": [],
-  "date": "2026-12-23T12:53:17-05:00",
+  "date": "2026-12-25T18:41:36.883002+00:00",
   "level_hint": "",
   "loc_status": "ok",
   "salary": "",
@@ -110,9 +15,9 @@
   "years": null,
   "skills": [
    "datos_bd",
-   "python"
+   "automatizacion"
   ],
-  "score": 18,
+  "score": 22,
   "reasons": [
    "prácticas/intern",
    "abierto a Perú/LATAM/mundo",
