@@ -1,25 +1,29 @@
 [
  {
-  "source": "Computrabajo",
-  "id": "Computrabajo:4748B040CF5DA85D61373E686DCF3405",
-  "title": "Practicante Preprofesional de Automatización y Procesos (IA)",
-  "company": "Canvia",
-  "url": "https://pe.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-practicante-preprofesional-de-automatizacion-y-procesos-ia-en-lima-4748B040CF5DA85D61373E686DCF3405",
-  "location": "Lima, Lima, Presencial y remoto",
-  "tags": [],
-  "date": "2026-12-25T18:41:36.883002+00:00",
-  "level_hint": "",
+  "source": "Jobicy",
+  "id": "Jobicy:171835",
+  "title": "Software Engineer - Python - Cloud - graduate level",
+  "company": "Canonical",
+  "url": "https://jobicy.com/jobs/171835-software-engineer-python-cloud-graduate-level-2",
+  "location": "LATAM,  Canada,  USA",
+  "tags": [
+   "Software Engineering"
+  ],
+  "date": "2026-12-26T12:36:54+00:00",
+  "level_hint": "Any",
   "loc_status": "ok",
   "salary": "",
-  "level": "Prácticas",
+  "level": "Junior",
   "years": null,
   "skills": [
-   "datos_bd",
-   "automatizacion"
+   "general_sistemas",
+   "soporte_redes",
+   "python",
+   "datos_bd"
   ],
-  "score": 22,
+  "score": 17,
   "reasons": [
-   "prácticas/intern",
+   "junior/entry",
    "abierto a Perú/LATAM/mundo",
    "reciente"
   ]
