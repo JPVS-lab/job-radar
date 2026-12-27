@@ -1,30 +1,71 @@
 [
  {
-  "source": "Jobicy",
-  "id": "Jobicy:171835",
-  "title": "Software Engineer - Python - Cloud - graduate level",
-  "company": "Canonical",
-  "url": "https://jobicy.com/jobs/171835-software-engineer-python-cloud-graduate-level-2",
-  "location": "LATAM,  Canada,  USA",
+  "source": "Himalayas",
+  "id": "Himalayas:https://himalayas.app/companies/sezzle/jobs/junior-software-engineer-with-accounting-experience-latam-4135151397",
+  "title": "Junior Software Engineer with Accounting Experience (LATAM)",
+  "company": "Sezzle",
+  "url": "https://himalayas.app/companies/sezzle/jobs/junior-software-engineer-with-accounting-experience-latam-4135151397?utm_source=api",
+  "location": "Anguilla, Antigua and Barbuda, Argentina, Aruba, Bahamas",
   "tags": [
-   "Software Engineering"
+   "Software-Engineer",
+   "Backend-Development",
+   "Fullstack-Development",
+   "Fintech",
+   "LATAM-Software-Engineer-Accounting-Focus",
+   "Accounting-Software-Engineer",
+   "Junior-Backend-Software-Engineer",
+   "Software-Developer-With-Financial-Background"
   ],
-  "date": "2026-12-26T12:36:54+00:00",
-  "level_hint": "Any",
+  "date": "2026-12-26T21:30:58+00:00",
+  "level_hint": "Entry-level",
   "loc_status": "ok",
-  "salary": "",
+  "salary": "USD 1,500–4,000/monthly",
   "level": "Junior",
   "years": null,
   "skills": [
    "general_sistemas",
-   "soporte_redes",
    "python",
-   "datos_bd"
+   "automatizacion",
+   "web",
+   "java_csharp",
+   "datos_bd",
+   "soporte_redes",
+   "ciberseguridad",
+   "qa"
   ],
-  "score": 17,
+  "score": 16,
   "reasons": [
    "junior/entry",
    "abierto a Perú/LATAM/mundo",
+   "reciente"
+  ]
+ },
+ {
+  "source": "Jobicy",
+  "id": "Jobicy:171867",
+  "title": "DevOps Engineer, Edge and Developer Experience (Remote Eligible in Bulgaria)",
+  "company": "Smartsheet",
+  "url": "https://jobicy.com/jobs/171867-devops-engineer-edge-and-developer-experience-remote-eligible-in-bulgaria-2",
+  "location": "Bulgaria",
+  "tags": [
+   "DevOps & Infrastructure"
+  ],
+  "date": "2026-12-26T14:51:36+00:00",
+  "level_hint": "Any",
+  "loc_status": "unknown",
+  "salary": "",
+  "level": "Sin nivel indicado",
+  "years": 2,
+  "skills": [
+   "general_sistemas",
+   "soporte_redes",
+   "python",
+   "automatizacion",
+   "datos_bd",
+   "ciberseguridad"
+  ],
+  "score": 7,
+  "reasons": [
    "reciente"
   ]
  }
