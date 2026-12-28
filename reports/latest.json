@@ -1,71 +1,78 @@
 [
  {
-  "source": "Himalayas",
-  "id": "Himalayas:https://himalayas.app/companies/sezzle/jobs/junior-software-engineer-with-accounting-experience-latam-4135151397",
-  "title": "Junior Software Engineer with Accounting Experience (LATAM)",
-  "company": "Sezzle",
-  "url": "https://himalayas.app/companies/sezzle/jobs/junior-software-engineer-with-accounting-experience-latam-4135151397?utm_source=api",
-  "location": "Anguilla, Antigua and Barbuda, Argentina, Aruba, Bahamas",
+  "source": "Arbeitnow",
+  "id": "Arbeitnow:informationssicherheit-junior-berlin-462362",
+  "title": "Informationssicherheit - Junior (m/w/d)",
+  "company": "SICODA GmbH",
+  "url": "https://www.arbeitnow.com/jobs/companies/sicoda-gmbh/informationssicherheit-junior-berlin-462362",
+  "location": "Berlin",
   "tags": [
-   "Software-Engineer",
-   "Backend-Development",
-   "Fullstack-Development",
-   "Fintech",
-   "LATAM-Software-Engineer-Accounting-Focus",
-   "Accounting-Software-Engineer",
-   "Junior-Backend-Software-Engineer",
-   "Software-Developer-With-Financial-Background"
+   "Remote",
+   "IT Security"
   ],
-  "date": "2026-12-26T21:30:58+00:00",
-  "level_hint": "Entry-level",
-  "loc_status": "ok",
-  "salary": "USD 1,500–4,000/monthly",
+  "date": "2026-12-28T12:00:52+00:00",
+  "level_hint": "",
+  "loc_status": "unknown",
+  "salary": "",
   "level": "Junior",
   "years": null,
   "skills": [
-   "general_sistemas",
-   "python",
-   "automatizacion",
-   "web",
-   "java_csharp",
-   "datos_bd",
-   "soporte_redes",
    "ciberseguridad",
-   "qa"
+   "general_sistemas"
   ],
-  "score": 16,
+  "score": 10,
   "reasons": [
    "junior/entry",
+   "reciente"
+  ]
+ },
+ {
+  "source": "Computrabajo",
+  "id": "Computrabajo:FBF2125EB410ABCE61373E686DCF3405",
+  "title": "Practicante de Ingeniería de Sistemas – .NET / C# / SQL Server",
+  "company": "PINTURAS ANYPSA - Una empresa del Grupo Torvisco",
+  "url": "https://pe.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-practicante-de-ingenieria-de-sistemas-net-c-sql-server-residentes-lima-norte-o-rapida-accesibilidad-preferencia-con-estudios-tecnicos-o-universitarios-en-los-olivos-FBF2125EB410ABCE61373E686DCF3405",
+  "location": "Los Olivos, Lima",
+  "tags": [],
+  "date": "2026-12-28T22:24:08.758629+00:00",
+  "level_hint": "",
+  "loc_status": "ok",
+  "salary": "",
+  "level": "Prácticas",
+  "years": null,
+  "skills": [
+   "general_sistemas",
+   "datos_bd",
+   "java_csharp"
+  ],
+  "score": 19,
+  "reasons": [
+   "prácticas/intern",
    "abierto a Perú/LATAM/mundo",
    "reciente"
   ]
  },
  {
-  "source": "Jobicy",
-  "id": "Jobicy:171867",
-  "title": "DevOps Engineer, Edge and Developer Experience (Remote Eligible in Bulgaria)",
-  "company": "Smartsheet",
-  "url": "https://jobicy.com/jobs/171867-devops-engineer-edge-and-developer-experience-remote-eligible-in-bulgaria-2",
-  "location": "Bulgaria",
-  "tags": [
-   "DevOps & Infrastructure"
-  ],
-  "date": "2026-12-26T14:51:36+00:00",
-  "level_hint": "Any",
-  "loc_status": "unknown",
+  "source": "Computrabajo",
+  "id": "Computrabajo:5B5AB6EFED8CDA1261373E686DCF3405",
+  "title": "Practicante Profesional de TI / recién egresado",
+  "company": "SIFRAH",
+  "url": "https://pe.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-practicante-profesional-de-ti-recien-egresado-en-santiago-de-surco-5B5AB6EFED8CDA1261373E686DCF3405",
+  "location": "Santiago De Surco, Lima",
+  "tags": [],
+  "date": "2026-12-28T22:24:08.758629+00:00",
+  "level_hint": "",
+  "loc_status": "ok",
   "salary": "",
-  "level": "Sin nivel indicado",
-  "years": 2,
+  "level": "Prácticas",
+  "years": null,
   "skills": [
-   "general_sistemas",
-   "soporte_redes",
-   "python",
-   "automatizacion",
-   "datos_bd",
-   "ciberseguridad"
+   "general_sistemas"
   ],
-  "score": 7,
+  "score": 17,
   "reasons": [
+   "prácticas/intern",
+   "abierto a Perú/LATAM/mundo",
    "reciente"
   ]
  }
