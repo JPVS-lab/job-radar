@@ -1,80 +1,82 @@
 [
  {
-  "source": "Bumeran",
-  "id": "Bumeran:1118713874",
-  "title": "Practicante de TI",
-  "company": "OPTIMA",
-  "url": "https://www.bumeran.com.pe/empleos/practicante-de-ti-1118713874.html",
-  "location": "Surco, Lima, Remoto",
-  "tags": [],
-  "date": "2026-12-29T12:22:08-05:00",
-  "level_hint": "",
+  "source": "Himalayas",
+  "id": "Himalayas:https://himalayas.app/companies/inetum/jobs/analista-de-datos-jr",
+  "title": "Analista de Datos Jr.",
+  "company": "Inetum",
+  "url": "https://himalayas.app/companies/inetum/jobs/analista-de-datos-jr?utm_source=api",
+  "location": "Peru",
+  "tags": [
+   "Data-Analyst",
+   "Data-Engineering",
+   "Business-Intelligence",
+   "SQL-Developer",
+   "ETL-Developer"
+  ],
+  "date": "2026-12-29T23:33:14+00:00",
+  "level_hint": "Entry-level",
   "loc_status": "ok",
   "salary": "",
-  "level": "Prácticas",
+  "level": "Junior",
   "years": null,
   "skills": [
-   "general_sistemas",
-   "web",
-   "java_csharp",
    "datos_bd",
-   "qa"
+   "soporte_redes",
+   "general_sistemas"
   ],
-  "score": 22,
+  "score": 16,
   "reasons": [
-   "prácticas/intern",
+   "junior/entry",
    "abierto a Perú/LATAM/mundo",
    "reciente"
   ]
  },
  {
-  "source": "Bumeran",
-  "id": "Bumeran:1118714013",
-  "title": "Practicante TI",
-  "company": "ENOTRIA",
-  "url": "https://www.bumeran.com.pe/empleos/practicante-ti-1118714013.html",
-  "location": "Ate, Lima, Presencial",
-  "tags": [],
-  "date": "2026-12-29T13:26:18-05:00",
-  "level_hint": "",
-  "loc_status": "ok",
-  "salary": "",
-  "level": "Prácticas",
-  "years": null,
-  "skills": [
-   "general_sistemas",
-   "python",
-   "web",
-   "datos_bd",
-   "ciberseguridad",
-   "qa"
+  "source": "Arbeitnow",
+  "id": "Arbeitnow:remote-technical-support-engineer-l2-paris-110201",
+  "title": "Technical Support Engineer, L2",
+  "company": "Lemonway",
+  "url": "https://www.arbeitnow.fr/jobs/companies/lemonway/remote-technical-support-engineer-l2-paris-110201",
+  "location": "Poste à distance",
+  "tags": [
+   "Operations",
+   "Remote"
   ],
-  "score": 19,
-  "reasons": [
-   "prácticas/intern",
-   "abierto a Perú/LATAM/mundo",
-   "reciente"
-  ]
- },
- {
-  "source": "Bumeran",
-  "id": "Bumeran:1118713839",
-  "title": "Practicante de Comunicación y Redes Sociales",
-  "company": "CENTRUM PUCP",
-  "url": "https://www.bumeran.com.pe/empleos/practicante-de-comunicacion-y-redes-sociales-1118713839.html",
-  "location": "Lima, Lima, Presencial",
-  "tags": [],
-  "date": "2026-12-29T12:09:27-05:00",
+  "date": "2026-12-30T15:51:24+00:00",
   "level_hint": "",
-  "loc_status": "ok",
+  "loc_status": "unknown",
   "salary": "",
-  "level": "Prácticas",
+  "level": "Sin nivel indicado",
   "years": null,
   "skills": [
    "soporte_redes",
+   "python",
+   "automatizacion",
    "datos_bd"
   ],
-  "score": 19,
+  "score": 7,
+  "reasons": [
+   "reciente"
+  ]
+ },
+ {
+  "source": "Computrabajo",
+  "id": "Computrabajo:1DE4EF3FFD5BFA1961373E686DCF3405",
+  "title": "Practicante Profesional de Soporte Service Desk N1 / Remoto",
+  "company": "Canvia",
+  "url": "https://pe.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-practicante-profesional-de-soporte-service-desk-n1-remoto-en-lima-1DE4EF3FFD5BFA1961373E686DCF3405",
+  "location": "Lima, Lima, Remoto",
+  "tags": [],
+  "date": "2026-12-30T23:30:58.545995+00:00",
+  "level_hint": "",
+  "loc_status": "ok",
+  "salary": "",
+  "level": "Prácticas",
+  "years": null,
+  "skills": [
+   "soporte_redes"
+  ],
+  "score": 21,
   "reasons": [
    "prácticas/intern",
    "abierto a Perú/LATAM/mundo",
@@ -82,14 +84,14 @@
   ]
  },
  {
-  "source": "Bumeran",
-  "id": "Bumeran:1118712639",
-  "title": "Practicante de Desarrollo de Software (SAP)",
-  "company": "SERVITEK CONSULTING",
-  "url": "https://www.bumeran.com.pe/empleos/practicante-de-desarrollo-de-software-sap-1118712639.html",
-  "location": "Miraflores, Lima, Presencial",
+  "source": "Computrabajo",
+  "id": "Computrabajo:4E94D06F5DB3778561373E686DCF3405",
+  "title": "Practicante de Sistemas / Soporte TI / Redes / Planilla completa",
+  "company": "Importante empresa del sector",
+  "url": "https://pe.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-practicante-de-sistemas-soporte-ti-redes-planilla-completa-en-ate-4E94D06F5DB3778561373E686DCF3405",
+  "location": "Ate, Lima",
   "tags": [],
-  "date": "2026-12-28T15:42:44-05:00",
+  "date": "2026-12-30T23:30:58.545995+00:00",
   "level_hint": "",
   "loc_status": "ok",
   "salary": "",
@@ -97,10 +99,33 @@
   "years": null,
   "skills": [
    "general_sistemas",
-   "soporte_redes",
-   "qa"
+   "soporte_redes"
   ],
-  "score": 19,
+  "score": 20,
+  "reasons": [
+   "prácticas/intern",
+   "abierto a Perú/LATAM/mundo",
+   "reciente"
+  ]
+ },
+ {
+  "source": "Computrabajo",
+  "id": "Computrabajo:B4A4546E987F830D61373E686DCF3405",
+  "title": "Practicante Profesional de Soporte Service Desk N1 / Presencial",
+  "company": "Canvia",
+  "url": "https://pe.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-practicante-profesional-de-soporte-service-desk-n1-presencial-en-lima-B4A4546E987F830D61373E686DCF3405",
+  "location": "Lima, Lima",
+  "tags": [],
+  "date": "2026-12-30T23:30:58.545995+00:00",
+  "level_hint": "",
+  "loc_status": "ok",
+  "salary": "",
+  "level": "Prácticas",
+  "years": null,
+  "skills": [
+   "soporte_redes"
+  ],
+  "score": 18,
   "reasons": [
    "prácticas/intern",
    "abierto a Perú/LATAM/mundo",
