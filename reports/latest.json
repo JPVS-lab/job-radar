@@ -1,104 +1,19 @@
 [
  {
-  "source": "Himalayas",
-  "id": "Himalayas:https://himalayas.app/companies/inetum/jobs/analista-de-datos-jr",
-  "title": "Analista de Datos Jr.",
-  "company": "Inetum",
-  "url": "https://himalayas.app/companies/inetum/jobs/analista-de-datos-jr?utm_source=api",
-  "location": "Peru",
-  "tags": [
-   "Data-Analyst",
-   "Data-Engineering",
-   "Business-Intelligence",
-   "SQL-Developer",
-   "ETL-Developer"
-  ],
-  "date": "2026-12-29T23:33:14+00:00",
-  "level_hint": "Entry-level",
-  "loc_status": "ok",
-  "salary": "",
-  "level": "Junior",
-  "years": null,
-  "skills": [
-   "datos_bd",
-   "soporte_redes",
-   "general_sistemas"
-  ],
-  "score": 16,
-  "reasons": [
-   "junior/entry",
-   "abierto a Perú/LATAM/mundo",
-   "reciente"
-  ]
- },
- {
-  "source": "Arbeitnow",
-  "id": "Arbeitnow:remote-technical-support-engineer-l2-paris-110201",
-  "title": "Technical Support Engineer, L2",
-  "company": "Lemonway",
-  "url": "https://www.arbeitnow.fr/jobs/companies/lemonway/remote-technical-support-engineer-l2-paris-110201",
-  "location": "Poste à distance",
-  "tags": [
-   "Operations",
-   "Remote"
-  ],
-  "date": "2026-12-30T15:51:24+00:00",
-  "level_hint": "",
-  "loc_status": "unknown",
-  "salary": "",
-  "level": "Sin nivel indicado",
-  "years": null,
-  "skills": [
-   "soporte_redes",
-   "python",
-   "automatizacion",
-   "datos_bd"
-  ],
-  "score": 7,
-  "reasons": [
-   "reciente"
-  ]
- },
- {
   "source": "Computrabajo",
-  "id": "Computrabajo:1DE4EF3FFD5BFA1961373E686DCF3405",
-  "title": "Practicante Profesional de Soporte Service Desk N1 / Remoto",
-  "company": "Canvia",
-  "url": "https://pe.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-practicante-profesional-de-soporte-service-desk-n1-remoto-en-lima-1DE4EF3FFD5BFA1961373E686DCF3405",
-  "location": "Lima, Lima, Remoto",
+  "id": "Computrabajo:6AB5026AC29B26E861373E686DCF3405",
+  "title": "Practicante Pre Profesional Soporte Tecnológico y Transformación Digital",
+  "company": "ManpowerGroup",
+  "url": "https://pe.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-practicante-pre-profesional-soporte-tecnologico-y-transformacion-digital-en-la-molina-6AB5026AC29B26E861373E686DCF3405",
+  "location": "La Molina, Lima, Presencial y remoto",
   "tags": [],
-  "date": "2026-12-30T23:30:58.545995+00:00",
+  "date": "2026-12-31T19:48:38.905938+00:00",
   "level_hint": "",
   "loc_status": "ok",
   "salary": "",
   "level": "Prácticas",
   "years": null,
   "skills": [
-   "soporte_redes"
-  ],
-  "score": 21,
-  "reasons": [
-   "prácticas/intern",
-   "abierto a Perú/LATAM/mundo",
-   "reciente"
-  ]
- },
- {
-  "source": "Computrabajo",
-  "id": "Computrabajo:4E94D06F5DB3778561373E686DCF3405",
-  "title": "Practicante de Sistemas / Soporte TI / Redes / Planilla completa",
-  "company": "Importante empresa del sector",
-  "url": "https://pe.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-practicante-de-sistemas-soporte-ti-redes-planilla-completa-en-ate-4E94D06F5DB3778561373E686DCF3405",
-  "location": "Ate, Lima",
-  "tags": [],
-  "date": "2026-12-30T23:30:58.545995+00:00",
-  "level_hint": "",
-  "loc_status": "ok",
-  "salary": "",
-  "level": "Prácticas",
-  "years": null,
-  "skills": [
-   "general_sistemas",
    "soporte_redes"
   ],
   "score": 20,
@@ -109,23 +24,50 @@
   ]
  },
  {
-  "source": "Computrabajo",
-  "id": "Computrabajo:B4A4546E987F830D61373E686DCF3405",
-  "title": "Practicante Profesional de Soporte Service Desk N1 / Presencial",
-  "company": "Canvia",
-  "url": "https://pe.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-practicante-profesional-de-soporte-service-desk-n1-presencial-en-lima-B4A4546E987F830D61373E686DCF3405",
-  "location": "Lima, Lima",
+  "source": "Bumeran",
+  "id": "Bumeran:1118716200",
+  "title": "Practicante de Optimización IA - Construcción",
+  "company": "Grupo Flesan",
+  "url": "https://www.bumeran.com.pe/empleos/practicante-de-optimizacion-ia-construccion-1118716200.html",
+  "location": "Magdalena del Mar, Lima, Presencial",
   "tags": [],
-  "date": "2026-12-30T23:30:58.545995+00:00",
+  "date": "2026-12-31T12:09:55-05:00",
   "level_hint": "",
   "loc_status": "ok",
   "salary": "",
   "level": "Prácticas",
   "years": null,
   "skills": [
-   "soporte_redes"
+   "datos_bd",
+   "automatizacion",
+   "soporte_redes",
+   "general_sistemas"
   ],
-  "score": 18,
+  "score": 19,
+  "reasons": [
+   "prácticas/intern",
+   "abierto a Perú/LATAM/mundo",
+   "reciente"
+  ]
+ },
+ {
+  "source": "Computrabajo",
+  "id": "Computrabajo:49C57F12EB21FDC361373E686DCF3405",
+  "title": "Practicante de Optimización IA en Ingeniería",
+  "company": "Flesan del Peru SAC",
+  "url": "https://pe.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-practicante-de-optimizacion-ia-en-ingenieria-construccion-en-magdalena-del-mar-49C57F12EB21FDC361373E686DCF3405",
+  "location": "Magdalena Del Mar, Lima",
+  "tags": [],
+  "date": "2026-12-31T19:48:38.905938+00:00",
+  "level_hint": "",
+  "loc_status": "ok",
+  "salary": "",
+  "level": "Prácticas",
+  "years": null,
+  "skills": [
+   "datos_bd"
+  ],
+  "score": 17,
   "reasons": [
    "prácticas/intern",
    "abierto a Perú/LATAM/mundo",
