@@ -1,1 +1,27 @@
-[]
+[
+ {
+  "source": "Computrabajo",
+  "id": "Computrabajo:66AA47BE4D13E71761373E686DCF3405",
+  "title": "Practicante de IA, Bots y Automatización de Procesos",
+  "company": "SOLUTIA PERU REALTY E.I.R.L.",
+  "url": "https://pe.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-practicante-de-ia-bots-y-automatizacion-de-procesos-en-san-isidro-66AA47BE4D13E71761373E686DCF3405",
+  "location": "San Isidro, Lima",
+  "tags": [],
+  "date": "2027-01-02T18:20:03.271100+00:00",
+  "level_hint": "",
+  "loc_status": "ok",
+  "salary": "S/. 1.400,00 (Mensual)",
+  "level": "Prácticas",
+  "years": null,
+  "skills": [
+   "datos_bd",
+   "automatizacion"
+  ],
+  "score": 20,
+  "reasons": [
+   "prácticas/intern",
+   "abierto a Perú/LATAM/mundo",
+   "reciente"
+  ]
+ }
+]
